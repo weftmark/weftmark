@@ -30,7 +30,7 @@ RUN npm run build
 
 # Pinned by version + digest (reproducible). Dependabot (docker, /frontend) refreshes the digest
 # on same-version rebuilds and bumps stable releases; mainline (odd) minors are ignored.
-FROM nginx:1.31.9-alpine@sha256:fb4658584bd9a916ffb6f6e365f97c25cfdb2923801f551ea08356e695f14ff7
+FROM nginx:1.31.10-alpine@sha256:7fc0fb4af7bf006aeb31aea88069976060f8f0a0a86b667126742cc17f4e31ae
 COPY --from=builder /app/dist /usr/share/nginx/html
 COPY nginx.conf /etc/nginx/conf.d/default.conf
 COPY docker-entrypoint.sh /docker-entrypoint.sh

@@ -29,7 +29,7 @@ RUN node -e " \
 # bumps the digest when the same version is rebuilt (Alpine/nginx CVE fixes) and the tag when
 # a new stable release ships; odd (mainline) minors are ignored in .github/dependabot.yml.
 # A merge to dev that touches errors/ publishes :dev-latest (publish-error-container.yml).
-FROM nginx:1.31.9-alpine@sha256:fb4658584bd9a916ffb6f6e365f97c25cfdb2923801f551ea08356e695f14ff7
+FROM nginx:1.31.10-alpine@sha256:7fc0fb4af7bf006aeb31aea88069976060f8f0a0a86b667126742cc17f4e31ae
 COPY --from=build /build/errors/404.html /usr/share/nginx/html/
 COPY --from=build /build/errors/500.html /usr/share/nginx/html/
 COPY errors/nginx.conf /etc/nginx/conf.d/default.conf
