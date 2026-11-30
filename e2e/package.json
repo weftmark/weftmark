@@ -12,6 +12,6 @@
     "dotenv": "^18.0.10"
   },
   "dependencies": {
-    "@clerk/testing": "^2.3.4"
+    "@clerk/testing": "^2.3.9"
   }
 }
