@@ -68,7 +68,7 @@
     },
     {
       "bom-ref": "requirements-L21",
-      "description": "requirements line 21: boto3==1.44.7",
+      "description": "requirements line 21: boto3==1.44.12",
       "externalReferences": [
         {
           "comment": "implicit dist url",
@@ -77,9 +77,9 @@
         }
       ],
       "name": "boto3",
-      "purl": "pkg:pypi/boto3@1.44.7",
+      "purl": "pkg:pypi/boto3@1.44.12",
       "type": "library",
-      "version": "1.44.7"
+      "version": "1.44.12"
     },
     {
       "bom-ref": "requirements-L9",
@@ -179,7 +179,7 @@
     },
     {
       "bom-ref": "requirements-L11",
-      "description": "requirements line 11: httpx==0.28.1",
+      "description": "requirements line 11: httpx==0.29.0",
       "externalReferences": [
         {
           "comment": "implicit dist url",
@@ -188,9 +188,9 @@
         }
       ],
       "name": "httpx",
-      "purl": "pkg:pypi/httpx@0.28.1",
+      "purl": "pkg:pypi/httpx@0.29.0",
       "type": "library",
-      "version": "0.28.1"
+      "version": "0.29.0"
     },
     {
       "bom-ref": "requirements-L19",
@@ -478,7 +478,7 @@
     },
     {
       "bom-ref": "requirements-L10",
-      "description": "requirements line 10: redis==8.1.0",
+      "description": "requirements line 10: redis==8.2.0",
       "externalReferences": [
         {
           "comment": "implicit dist url",
@@ -487,13 +487,13 @@
         }
       ],
       "name": "redis",
-      "purl": "pkg:pypi/redis@8.1.0",
+      "purl": "pkg:pypi/redis@8.2.0",
       "type": "library",
-      "version": "8.1.0"
+      "version": "8.2.0"
     },
     {
       "bom-ref": "requirements-L37",
-      "description": "requirements line 37: sentry-sdk[fastapi,celery]==2.75.0",
+      "description": "requirements line 37: sentry-sdk[fastapi,celery]==3.0.1",
       "externalReferences": [
         {
           "comment": "implicit dist url",
@@ -512,9 +512,9 @@
           "value": "fastapi"
         }
       ],
-      "purl": "pkg:pypi/sentry-sdk@2.75.0",
+      "purl": "pkg:pypi/sentry-sdk@3.0.1",
       "type": "library",
-      "version": "2.75.0"
+      "version": "3.0.1"
     },
     {
       "bom-ref": "requirements-L25",
@@ -553,7 +553,7 @@
     },
     {
       "bom-ref": "requirements-L20",
-      "description": "requirements line 20: svix==2.10.0",
+      "description": "requirements line 20: svix==2.11.1",
       "externalReferences": [
         {
           "comment": "implicit dist url",
@@ -562,9 +562,9 @@
         }
       ],
       "name": "svix",
-      "purl": "pkg:pypi/svix@2.10.0",
+      "purl": "pkg:pypi/svix@2.11.1",
       "type": "library",
-      "version": "2.10.0"
+      "version": "2.11.1"
     },
     {
       "bom-ref": "requirements-L2",
@@ -702,7 +702,7 @@
     }
   ],
   "metadata": {
-    "timestamp": "2026-11-30T13:09:22.089230+00:00",
+    "timestamp": "2026-12-01T04:57:31.084415+00:00",
     "tools": {
       "components": [
         {
@@ -752,7 +752,7 @@
           ],
           "name": "cyclonedx-py",
           "type": "application",
-          "version": "9.0.0"
+          "version": "9.0.1"
         },
         {
           "description": "Python library for CycloneDX",
@@ -801,12 +801,12 @@
           ],
           "name": "cyclonedx-python-lib",
           "type": "library",
-          "version": "11.13.0"
+          "version": "11.14.0"
         }
       ]
     }
   },
-  "serialNumber": "urn:uuid:3de479e4-6396-4125-a75d-b4f7ecb691d6",
+  "serialNumber": "urn:uuid:edc64390-2cfa-4b6f-91e9-06aaef73823d",
   "version": 1,
   "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
   "bomFormat": "CycloneDX",
