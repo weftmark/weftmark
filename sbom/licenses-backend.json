@@ -117,12 +117,12 @@
   {
     "License": "Apache-2.0",
     "Name": "boto3",
-    "Version": "1.44.7"
+    "Version": "1.44.12"
   },
   {
     "License": "Apache-2.0",
     "Name": "botocore",
-    "Version": "1.44.15"
+    "Version": "1.44.16"
   },
   {
     "License": "BSD-3-Clause",
@@ -182,12 +182,12 @@
   {
     "License": "Apache Software License",
     "Name": "cyclonedx-bom",
-    "Version": "9.0.0"
+    "Version": "9.0.1"
   },
   {
     "License": "Apache Software License",
     "Name": "cyclonedx-python-lib",
-    "Version": "11.13.0"
+    "Version": "11.14.0"
   },
   {
     "License": "Python Software Foundation License",
@@ -255,9 +255,9 @@
     "Version": "0.9.0"
   },
   {
-    "License": "BSD License",
+    "License": "BSD-3-Clause",
     "Name": "httpx",
-    "Version": "0.28.1"
+    "Version": "0.29.0"
   },
   {
     "License": "BSD-3-Clause",
@@ -547,7 +547,7 @@
   {
     "License": "MIT",
     "Name": "redis",
-    "Version": "8.1.0"
+    "Version": "8.2.0"
   },
   {
     "License": "MIT",
@@ -592,7 +592,7 @@
   {
     "License": "MIT",
     "Name": "sentry-sdk",
-    "Version": "2.75.0"
+    "Version": "3.0.1"
   },
   {
     "License": "MIT License",
@@ -617,7 +617,7 @@
   {
     "License": "MIT",
     "Name": "svix",
-    "Version": "2.10.0"
+    "Version": "2.11.1"
   },
   {
     "License": "MIT",
