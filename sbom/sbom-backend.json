@@ -702,7 +702,7 @@
     }
   ],
   "metadata": {
-    "timestamp": "2026-11-23T11:59:03.875830+00:00",
+    "timestamp": "2026-11-30T13:09:22.089230+00:00",
     "tools": {
       "components": [
         {
@@ -801,12 +801,12 @@
           ],
           "name": "cyclonedx-python-lib",
           "type": "library",
-          "version": "11.12.0"
+          "version": "11.13.0"
         }
       ]
     }
   },
-  "serialNumber": "urn:uuid:88f5e9ac-2968-416f-9762-0a890f586d59",
+  "serialNumber": "urn:uuid:3de479e4-6396-4125-a75d-b4f7ecb691d6",
   "version": 1,
   "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
   "bomFormat": "CycloneDX",
