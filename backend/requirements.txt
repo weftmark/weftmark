@@ -7,8 +7,8 @@ psycopg2-binary==2.9.13
 pydantic==2.14.4
 pydantic-settings==2.16.3
 celery[redis]==5.7.0
-redis==8.1.0
-httpx==0.28.1
+redis==8.2.0
+httpx==0.29.0
 ravelpy==0.3.1
 python-multipart==0.0.34
 pillow==13.0.0
@@ -17,8 +17,8 @@ email-validator==2.4.0
 PyJWT[crypto]==2.15.1
 cryptography==50.0.2
 itsdangerous==2.2.0
-svix==2.10.0
-boto3==1.44.7
+svix==2.11.1
+boto3==1.44.12
 psutil==7.2.2
 pip-audit
 croniter==7.0.0
@@ -34,4 +34,4 @@ opentelemetry-instrumentation-httpx==0.66b2
 opentelemetry-instrumentation-botocore==0.66b2
 opentelemetry-instrumentation-logging==0.66b2
 geoip2==5.4.0
-sentry-sdk[fastapi,celery]==2.75.0
+sentry-sdk[fastapi,celery]==3.0.1
