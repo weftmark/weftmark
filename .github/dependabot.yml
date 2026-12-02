@@ -12,7 +12,14 @@
 # If runtime-dep PRs still say chore(deps), GitHub is on a stale copy of this file:
 # check commit-message-options in the "Dependabot Updates" run log.
 #
-# Auto-merge is intentionally not configured; review manually.
+# Groups are split by update type: patch/minor updates are grouped, and every
+# major update gets its own PR (anything no group matches is ungrouped), so one
+# breaking upgrade no longer holds up a week's routine bumps.
+#
+# Auto-merge (.github/workflows/dependabot-auto-merge.yml) is keyed on the
+# GROUP NAME: only the groups listed there (low-risk tooling) are queued
+# automatically. Renaming a group here turns its auto-merge off until the
+# workflow's allowlist is updated too. Runtime groups and majors stay manual.
 
 version: 2
 updates:
@@ -32,9 +39,20 @@ updates:
       - dependencies
       - backend
     groups:
+      # Test/lint/type tooling from requirements-dev.txt; never shipped in the image.
+      backend-dev-tooling:
+        patterns:
+          - "pytest*"
+          - "ruff"
+          - "mypy"
+          - "bandit"
+          - "fakeredis"
+          - "types-*"
+        update-types: [minor, patch]
       backend-deps:
         patterns:
           - "*"
+        update-types: [minor, patch]
     assignees:
       - gx1400
 
@@ -54,9 +72,24 @@ updates:
       - dependencies
       - frontend
     groups:
+      # Lint and type-only devDependencies: checked by eslint/tsc, not part of the
+      # bundle. Build tooling (vite, plugins, tailwind) is deliberately NOT here:
+      # it shapes the shipped bundle, so it stays in frontend-deps.
+      frontend-dev-tooling:
+        dependency-type: development
+        patterns:
+          - "eslint"
+          - "eslint-*"
+          - "@typescript-eslint/*"
+          - "@types/node"
+          - "@types/react"
+          - "@types/react-dom"
+          - "typescript"
+        update-types: [minor, patch]
       frontend-deps:
         patterns:
           - "*"
+        update-types: [minor, patch]
     assignees:
       - gx1400
 
@@ -78,6 +111,7 @@ updates:
       e2e-deps:
         patterns:
           - "*"
+        update-types: [minor, patch]
     assignees:
       - gx1400
 
@@ -103,6 +137,7 @@ updates:
       docker-base-images:
         patterns:
           - "*"
+        update-types: [minor, patch]
     ignore:
       # nginx: odd minors are mainline; stay on the stable line (even minors). errors/ and
       # frontend/ pin nginx by version + digest, so Dependabot also refreshes the digest on same-version rebuilds.
@@ -132,6 +167,7 @@ updates:
       compose-images:
         patterns:
           - "*"
+        update-types: [minor, patch]
     ignore:
       - dependency-name: "postgres"
         update-types: ["version-update:semver-major"]
@@ -156,5 +192,6 @@ updates:
       actions:
         patterns:
           - "*"
+        update-types: [minor, patch]
     assignees:
       - gx1400
