@@ -52,7 +52,7 @@ Branches: `main` (prod-ready), `dev` (integration), `feature/*`, `fix/*`, `hotfi
 | Workflow | Trigger | What it does |
 | --- | --- | --- |
 | `ci-feature.yml` | push `feature/*`, `fix/*` | lint + typecheck |
-| `ci-dev-pr.yml` | PR to `dev` | **full suite — this is the merge gate**; tests don't re-run after merge |
+| `ci-dev-pr.yml` | PR to `dev`, `merge_group` | **full suite — this is the merge gate**; `dev` uses a merge queue, so the required checks re-run on the queue's merge commit (Codecov/SonarCloud skipped there); tests don't re-run after merge |
 | `ci-hotfix.yml` | push `hotfix/*` | full suite (lint, typecheck, pytest, migration, dep audit, docker build) |
 | `ci-main-pr.yml` | PR to `main` | lint, typecheck, dep audit, docker build; **no file writes allowed** |
 | `check-merge-source.yml` | PR to `main` | source branch must be `dev`, `hotfix/*`, or the bot's `release-please--branches--main` |

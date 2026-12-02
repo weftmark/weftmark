@@ -3,9 +3,9 @@
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
   "version": 1,
-  "serialNumber": "urn:uuid:412f851d-9148-46f0-93d7-e688a50a97dc",
+  "serialNumber": "urn:uuid:baf0e1f2-50f7-4e91-8c45-1d96a6b1bd87",
   "metadata": {
-    "timestamp": "2026-12-01T04:30:55.399Z",
+    "timestamp": "2026-12-02T03:40:47.794Z",
     "tools": {
       "components": [
         {
@@ -4201,8 +4201,8 @@
     {
       "type": "library",
       "name": "cross-spawn",
-      "version": "7.0.6",
-      "bom-ref": "weaving-site@0.216.14|cross-spawn@7.0.6",
+      "version": "7.1.2",
+      "bom-ref": "weaving-site@0.216.14|cross-spawn@7.1.2",
       "author": "André Cruz",
       "description": "Cross platform child_process#spawn and child_process#spawnSync",
       "licenses": [
@@ -4213,7 +4213,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/cross-spawn@7.0.6",
+      "purl": "pkg:npm/cross-spawn@7.1.2",
       "externalReferences": [
         {
           "url": "git+ssh://git@github.com/moxystudio/node-cross-spawn.git",
@@ -4231,12 +4231,12 @@
           "comment": "as detected from PackageJson property \"bugs.url\""
         },
         {
-          "url": "https://registry.npmjs.org/cross-spawn/-/cross-spawn-7.0.6.tgz",
+          "url": "https://registry.npmjs.org/cross-spawn/-/cross-spawn-7.1.2.tgz",
           "type": "distribution",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "b95d903963f69d6ceccb668ca7c69189b862f5d9731791e0879487681f4e893184c834e2249cb1d2ecb9d505ddc966ed00736e6b85c9cd429c6b73b3294777bc"
+              "content": "f013cadabfac2960bcb038a74702f0ac532ada55d3041c33618101f4b882ce77ccbab3a2e053af41f96add738b186f873dd3125697be93fb3debe02d0c43a03e"
             }
           ],
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -14175,7 +14175,7 @@
         "weaving-site@0.216.14|@humanwhocodes/retry@0.4.3",
         "weaving-site@0.216.14|@types/estree@1.0.9",
         "weaving-site@0.216.14|ajv@6.15.0",
-        "weaving-site@0.216.14|cross-spawn@7.0.6",
+        "weaving-site@0.216.14|cross-spawn@7.1.2",
         "weaving-site@0.216.14|debug@4.4.3",
         "weaving-site@0.216.14|escape-string-regexp@4.0.0",
         "weaving-site@0.216.14|eslint-scope@9.1.2",
@@ -14551,7 +14551,7 @@
       ]
     },
     {
-      "ref": "weaving-site@0.216.14|cross-spawn@7.0.6",
+      "ref": "weaving-site@0.216.14|cross-spawn@7.1.2",
       "dependsOn": [
         "weaving-site@0.216.14|path-key@3.1.1",
         "weaving-site@0.216.14|shebang-command@2.0.0",
