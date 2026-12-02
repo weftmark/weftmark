@@ -7,7 +7,7 @@
         {
           "comment": "implicit dist url",
           "type": "distribution",
-          "url": "https://pypi.org/simple/PyJWT/"
+          "url": "https://pypi.org/simple/pyjwt/"
         }
       ],
       "name": "PyJWT",
@@ -68,7 +68,7 @@
     },
     {
       "bom-ref": "requirements-L21",
-      "description": "requirements line 21: boto3==1.44.12",
+      "description": "requirements line 21: boto3==1.44.13",
       "externalReferences": [
         {
           "comment": "implicit dist url",
@@ -77,9 +77,9 @@
         }
       ],
       "name": "boto3",
-      "purl": "pkg:pypi/boto3@1.44.12",
+      "purl": "pkg:pypi/boto3@1.44.13",
       "type": "library",
-      "version": "1.44.12"
+      "version": "1.44.13"
     },
     {
       "bom-ref": "requirements-L9",
@@ -568,7 +568,7 @@
     },
     {
       "bom-ref": "requirements-L2",
-      "description": "requirements line 2: uvicorn[standard]==0.54.0",
+      "description": "requirements line 2: uvicorn[standard]==0.55.0",
       "externalReferences": [
         {
           "comment": "implicit dist url",
@@ -583,9 +583,9 @@
           "value": "standard"
         }
       ],
-      "purl": "pkg:pypi/uvicorn@0.54.0",
+      "purl": "pkg:pypi/uvicorn@0.55.0",
       "type": "library",
-      "version": "0.54.0"
+      "version": "0.55.0"
     }
   ],
   "dependencies": [
@@ -702,7 +702,7 @@
     }
   ],
   "metadata": {
-    "timestamp": "2026-12-01T04:57:31.084415+00:00",
+    "timestamp": "2026-12-02T13:30:38.318722+00:00",
     "tools": {
       "components": [
         {
@@ -752,7 +752,7 @@
           ],
           "name": "cyclonedx-py",
           "type": "application",
-          "version": "9.0.1"
+          "version": "9.0.2"
         },
         {
           "description": "Python library for CycloneDX",
@@ -806,7 +806,7 @@
       ]
     }
   },
-  "serialNumber": "urn:uuid:edc64390-2cfa-4b6f-91e9-06aaef73823d",
+  "serialNumber": "urn:uuid:68552266-1d29-4b08-8d41-0f91b9e4e33a",
   "version": 1,
   "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
   "bomFormat": "CycloneDX",
