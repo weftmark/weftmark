@@ -1,5 +1,5 @@
 fastapi==0.165.0
-uvicorn[standard]==0.54.0
+uvicorn[standard]==0.55.0
 sqlalchemy[asyncio]==2.1.9
 alembic==1.20.1
 asyncpg==0.32.0
@@ -18,7 +18,7 @@ PyJWT[crypto]==2.15.1
 cryptography==50.0.2
 itsdangerous==2.2.0
 svix==2.11.1
-boto3==1.44.12
+boto3==1.44.13
 psutil==7.2.2
 pip-audit
 croniter==7.0.0
