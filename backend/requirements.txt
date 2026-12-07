@@ -31,7 +31,7 @@ opentelemetry-instrumentation-sqlalchemy==0.66b2
 opentelemetry-instrumentation-celery==0.66b2
 opentelemetry-instrumentation-redis==0.66b2
 opentelemetry-instrumentation-httpx==0.66b2
-opentelemetry-instrumentation-botocore==0.66b2
+opentelemetry-instrumentation-botocore==0.66b3
 opentelemetry-instrumentation-logging==0.66b2
 geoip2==5.4.0
 sentry-sdk[fastapi,celery]==3.0.1
