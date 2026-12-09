@@ -16,10 +16,10 @@
 # major update gets its own PR (anything no group matches is ungrouped), so one
 # breaking upgrade no longer holds up a week's routine bumps.
 #
-# Auto-merge (.github/workflows/dependabot-auto-merge.yml) is keyed on the
-# GROUP NAME: only the groups listed there (low-risk tooling) are queued
-# automatically. Renaming a group here turns its auto-merge off until the
-# workflow's allowlist is updated too. Runtime groups and majors stay manual.
+# The *-dev-tooling groups were split out for auto-merge, but this repo has no
+# dependabot-auto-merge workflow yet, so every group is merged by hand today.
+# Library families that must move together (OpenTelemetry) get their own group
+# with no update-types filter; see the opentelemetry group below.
 
 version: 2
 updates:
@@ -39,6 +39,15 @@ updates:
       - dependencies
       - backend
     groups:
+      # OpenTelemetry ships as a lockstep family: the 1.x core (api, sdk, exporters)
+      # and the 0.NNbM instrumentation packages pin each other exactly, so a partial
+      # bump is unresolvable for pip. No update-types filter here: Dependabot doesn't
+      # classify 0.66b2 -> 0.66b3 as patch/minor, so a filter would drop the
+      # instrumentation bumps into one ungrouped PR each (as in #1254-#1257).
+      # Listed first because a dependency joins the first group that matches it.
+      opentelemetry:
+        patterns:
+          - "opentelemetry-*"
       # Test/lint/type tooling from requirements-dev.txt; never shipped in the image.
       backend-dev-tooling:
         patterns:
