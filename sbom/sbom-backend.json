@@ -68,7 +68,7 @@
     },
     {
       "bom-ref": "requirements-L21",
-      "description": "requirements line 21: boto3==1.44.13",
+      "description": "requirements line 21: boto3==1.44.19",
       "externalReferences": [
         {
           "comment": "implicit dist url",
@@ -77,9 +77,9 @@
         }
       ],
       "name": "boto3",
-      "purl": "pkg:pypi/boto3@1.44.13",
+      "purl": "pkg:pypi/boto3@1.44.19",
       "type": "library",
-      "version": "1.44.13"
+      "version": "1.44.19"
     },
     {
       "bom-ref": "requirements-L9",
@@ -149,7 +149,7 @@
     },
     {
       "bom-ref": "requirements-L1",
-      "description": "requirements line 1: fastapi==0.165.0",
+      "description": "requirements line 1: fastapi==0.165.2",
       "externalReferences": [
         {
           "comment": "implicit dist url",
@@ -158,9 +158,9 @@
         }
       ],
       "name": "fastapi",
-      "purl": "pkg:pypi/fastapi@0.165.0",
+      "purl": "pkg:pypi/fastapi@0.165.2",
       "type": "library",
-      "version": "0.165.0"
+      "version": "0.165.2"
     },
     {
       "bom-ref": "requirements-L36",
@@ -433,7 +433,7 @@
     },
     {
       "bom-ref": "requirements-L8",
-      "description": "requirements line 8: pydantic-settings==2.16.3",
+      "description": "requirements line 8: pydantic-settings==2.16.4",
       "externalReferences": [
         {
           "comment": "implicit dist url",
@@ -442,9 +442,9 @@
         }
       ],
       "name": "pydantic-settings",
-      "purl": "pkg:pypi/pydantic-settings@2.16.3",
+      "purl": "pkg:pypi/pydantic-settings@2.16.4",
       "type": "library",
-      "version": "2.16.3"
+      "version": "2.16.4"
     },
     {
       "bom-ref": "requirements-L13",
@@ -493,7 +493,7 @@
     },
     {
       "bom-ref": "requirements-L37",
-      "description": "requirements line 37: sentry-sdk[fastapi,celery]==3.0.1",
+      "description": "requirements line 37: sentry-sdk[fastapi,celery]==3.0.2",
       "externalReferences": [
         {
           "comment": "implicit dist url",
@@ -512,9 +512,9 @@
           "value": "fastapi"
         }
       ],
-      "purl": "pkg:pypi/sentry-sdk@3.0.1",
+      "purl": "pkg:pypi/sentry-sdk@3.0.2",
       "type": "library",
-      "version": "3.0.1"
+      "version": "3.0.2"
     },
     {
       "bom-ref": "requirements-L25",
@@ -532,7 +532,7 @@
     },
     {
       "bom-ref": "requirements-L3",
-      "description": "requirements line 3: sqlalchemy[asyncio]==2.1.9",
+      "description": "requirements line 3: sqlalchemy[asyncio]==2.1.10",
       "externalReferences": [
         {
           "comment": "implicit dist url",
@@ -547,13 +547,13 @@
           "value": "asyncio"
         }
       ],
-      "purl": "pkg:pypi/sqlalchemy@2.1.9",
+      "purl": "pkg:pypi/sqlalchemy@2.1.10",
       "type": "library",
-      "version": "2.1.9"
+      "version": "2.1.10"
     },
     {
       "bom-ref": "requirements-L20",
-      "description": "requirements line 20: svix==2.11.1",
+      "description": "requirements line 20: svix==2.11.2",
       "externalReferences": [
         {
           "comment": "implicit dist url",
@@ -562,9 +562,9 @@
         }
       ],
       "name": "svix",
-      "purl": "pkg:pypi/svix@2.11.1",
+      "purl": "pkg:pypi/svix@2.11.2",
       "type": "library",
-      "version": "2.11.1"
+      "version": "2.11.2"
     },
     {
       "bom-ref": "requirements-L2",
@@ -702,7 +702,7 @@
     }
   ],
   "metadata": {
-    "timestamp": "2026-12-07T12:53:12.232155+00:00",
+    "timestamp": "2026-12-09T06:52:59.607718+00:00",
     "tools": {
       "components": [
         {
@@ -806,7 +806,7 @@
       ]
     }
   },
-  "serialNumber": "urn:uuid:02b72346-d0ef-400a-8026-95c7ba074165",
+  "serialNumber": "urn:uuid:060959bd-c28d-49fc-8e4a-fb773afc4816",
   "version": 1,
   "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
   "bomFormat": "CycloneDX",

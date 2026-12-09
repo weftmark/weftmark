@@ -37,7 +37,7 @@
   {
     "License": "MIT",
     "Name": "SQLAlchemy",
-    "Version": "2.1.9"
+    "Version": "2.1.10"
   },
   {
     "License": "PSF-2.0; Python Software Foundation License",
@@ -117,12 +117,12 @@
   {
     "License": "Apache-2.0",
     "Name": "boto3",
-    "Version": "1.44.13"
+    "Version": "1.44.19"
   },
   {
     "License": "Apache-2.0",
     "Name": "botocore",
-    "Version": "1.44.19"
+    "Version": "1.44.21"
   },
   {
     "License": "BSD-3-Clause",
@@ -207,12 +207,12 @@
   {
     "License": "MIT",
     "Name": "fastapi",
-    "Version": "0.165.0"
+    "Version": "0.165.2"
   },
   {
     "License": "MIT",
     "Name": "filelock",
-    "Version": "4.3.3"
+    "Version": "4.4.1"
   },
   {
     "License": "MPL-2.0",
@@ -467,7 +467,7 @@
   {
     "License": "MIT",
     "Name": "platformdirs",
-    "Version": "4.14.9"
+    "Version": "4.14.10"
   },
   {
     "License": "BSD License",
@@ -512,7 +512,7 @@
   {
     "License": "MIT",
     "Name": "pydantic-settings",
-    "Version": "2.16.3"
+    "Version": "2.16.4"
   },
   {
     "License": "MIT",
@@ -592,7 +592,7 @@
   {
     "License": "MIT",
     "Name": "sentry-sdk",
-    "Version": "3.0.1"
+    "Version": "3.0.2"
   },
   {
     "License": "MIT",
@@ -622,7 +622,7 @@
   {
     "License": "MIT",
     "Name": "svix",
-    "Version": "2.11.1"
+    "Version": "2.11.2"
   },
   {
     "License": "MIT",
@@ -672,7 +672,7 @@
   {
     "License": "Apache Software License; MIT License",
     "Name": "uvloop",
-    "Version": "0.23.0"
+    "Version": "0.24.0"
   },
   {
     "License": "BSD; BSD License",
