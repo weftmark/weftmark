@@ -16,12 +16,41 @@
 # major update gets its own PR (anything no group matches is ungrouped), so one
 # breaking upgrade no longer holds up a week's routine bumps.
 #
-# The *-dev-tooling groups were split out for auto-merge, but this repo has no
-# dependabot-auto-merge workflow yet, so every group is merged by hand today.
+# Fewer PRs = fewer CI cycles (each merge also re-runs the suite in the dev merge
+# queue), so a normal week should produce about three PRs:
+#   backend-deps      all backend pip patch/minor, dev tooling included
+#   frontend-deps     all frontend npm patch/minor, dev tooling included
+#   tooling           ONE multi-ecosystem PR for e2e npm + compose images +
+#                     GitHub Actions (all build/test-only, so all chore)
+# plus docker-base-images and opentelemetry when those have releases.
 # Library families that must move together (OpenTelemetry) get their own group
 # with no update-types filter; see the opentelemetry group below.
+#
+# multi-ecosystem groups: commit-message and target-branch may ONLY be set on
+# the group (setting them on a member ecosystem is a config error), member
+# ecosystems need `patterns` and take their schedule from the group.
 
 version: 2
+
+multi-ecosystem-groups:
+  tooling:
+    schedule:
+      interval: weekly
+      day: monday
+      time: "04:00"
+      timezone: America/Denver
+    target-branch: dev
+    commit-message:
+      prefix: "chore(deps)"
+    # Majors stay out of the combined PR. `update-types` here is in the
+    # SchemaStore schema but not yet in GitHub's docs: if a major ever shows up
+    # inside the tooling PR, this key is being ignored.
+    update-types: [minor, patch]
+    labels:
+      - dependencies
+    assignees:
+      - gx1400
+
 updates:
   - package-ecosystem: pip
     directory: /backend
@@ -48,16 +77,8 @@ updates:
       opentelemetry:
         patterns:
           - "opentelemetry-*"
-      # Test/lint/type tooling from requirements-dev.txt; never shipped in the image.
-      backend-dev-tooling:
-        patterns:
-          - "pytest*"
-          - "ruff"
-          - "mypy"
-          - "bandit"
-          - "fakeredis"
-          - "types-*"
-        update-types: [minor, patch]
+      # Runtime and dev tooling together (pytest, ruff, mypy, types-* included):
+      # a separate dev-tooling group only cost an extra CI cycle per week.
       backend-deps:
         patterns:
           - "*"
@@ -81,20 +102,9 @@ updates:
       - dependencies
       - frontend
     groups:
-      # Lint and type-only devDependencies: checked by eslint/tsc, not part of the
-      # bundle. Build tooling (vite, plugins, tailwind) is deliberately NOT here:
-      # it shapes the shipped bundle, so it stays in frontend-deps.
-      frontend-dev-tooling:
-        dependency-type: development
-        patterns:
-          - "eslint"
-          - "eslint-*"
-          - "@typescript-eslint/*"
-          - "@types/node"
-          - "@types/react"
-          - "@types/react-dom"
-          - "typescript"
-        update-types: [minor, patch]
+      # Runtime, build and lint/type tooling together (eslint, typescript,
+      # @types/* included): a separate dev-tooling group only cost an extra CI
+      # cycle per week.
       frontend-deps:
         patterns:
           - "*"
@@ -103,26 +113,12 @@ updates:
       - gx1400
 
   # Playwright end-to-end suite: test tooling only, never shipped.
+  # Member of the `tooling` multi-ecosystem group (schedule, target branch,
+  # commit prefix and update-types come from the group).
   - package-ecosystem: npm
     directory: /e2e
-    schedule:
-      interval: weekly
-      day: monday
-      time: "04:00"
-      timezone: America/Denver
-    open-pull-requests-limit: 2
-    target-branch: dev
-    commit-message:
-      prefix: "chore(deps-dev)"
-    labels:
-      - dependencies
-    groups:
-      e2e-deps:
-        patterns:
-          - "*"
-        update-types: [minor, patch]
-    assignees:
-      - gx1400
+    multi-ecosystem-group: tooling
+    patterns: ["*"]
 
   # Base images the published containers ship on.
   - package-ecosystem: docker
@@ -158,49 +154,21 @@ updates:
   # Service images in the compose files (postgres, redis). The deployed stacks are
   # defined in Komodo, so these files are reference/dev copies; hence chore.
   # Postgres majors need a dump/restore, so they are upgraded by hand.
+  # Member of the `tooling` multi-ecosystem group.
   - package-ecosystem: docker-compose
     directory: /
-    schedule:
-      interval: weekly
-      day: monday
-      time: "04:00"
-      timezone: America/Denver
-    open-pull-requests-limit: 2
-    target-branch: dev
-    commit-message:
-      prefix: "chore(deps)"
+    multi-ecosystem-group: tooling
+    patterns: ["*"]
     labels:
-      - dependencies
       - infra
-    groups:
-      compose-images:
-        patterns:
-          - "*"
-        update-types: [minor, patch]
     ignore:
       - dependency-name: "postgres"
         update-types: ["version-update:semver-major"]
-    assignees:
-      - gx1400
 
+  # Member of the `tooling` multi-ecosystem group.
   - package-ecosystem: github-actions
     directory: /
-    schedule:
-      interval: weekly
-      day: monday
-      time: "04:00"
-      timezone: America/Denver
-    open-pull-requests-limit: 5
-    target-branch: dev
-    commit-message:
-      prefix: "chore(deps)"
+    multi-ecosystem-group: tooling
+    patterns: ["*"]
     labels:
-      - dependencies
       - ci/cd
-    groups:
-      actions:
-        patterns:
-          - "*"
-        update-types: [minor, patch]
-    assignees:
-      - gx1400
