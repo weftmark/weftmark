@@ -122,7 +122,7 @@
   {
     "License": "Apache-2.0",
     "Name": "botocore",
-    "Version": "1.44.21"
+    "Version": "1.44.23"
   },
   {
     "License": "BSD-3-Clause",
@@ -212,7 +212,7 @@
   {
     "License": "MIT",
     "Name": "filelock",
-    "Version": "4.4.1"
+    "Version": "4.6.0"
   },
   {
     "License": "MPL-2.0",
@@ -262,7 +262,7 @@
   {
     "License": "BSD-3-Clause",
     "Name": "idna",
-    "Version": "3.21"
+    "Version": "3.22"
   },
   {
     "License": "ISC License (ISCL)",
@@ -467,7 +467,7 @@
   {
     "License": "MIT",
     "Name": "platformdirs",
-    "Version": "4.14.10"
+    "Version": "4.15.0"
   },
   {
     "License": "BSD License",
@@ -480,9 +480,9 @@
     "Version": "0.5.4"
   },
   {
-    "License": "3-Clause BSD License",
+    "License": "BSD-3-Clause",
     "Name": "protobuf",
-    "Version": "7.36.2"
+    "Version": "7.37.0"
   },
   {
     "License": "BSD-3-Clause",
