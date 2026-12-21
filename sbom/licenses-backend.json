@@ -27,7 +27,7 @@
   {
     "License": "MIT; MIT License",
     "Name": "PyYAML",
-    "Version": "6.0.4"
+    "Version": "6.0.5"
   },
   {
     "License": "BSD-2-Clause",
@@ -92,7 +92,7 @@
   {
     "License": "BSD-3-Clause",
     "Name": "asgiref",
-    "Version": "3.13.0"
+    "Version": "3.14.0"
   },
   {
     "License": "Apache-2.0",
@@ -212,7 +212,7 @@
   {
     "License": "MIT",
     "Name": "filelock",
-    "Version": "4.6.0"
+    "Version": "4.7.0"
   },
   {
     "License": "MPL-2.0",
@@ -317,7 +317,7 @@
   {
     "License": "MIT License",
     "Name": "markdown-it-py",
-    "Version": "4.3.0"
+    "Version": "4.4.0"
   },
   {
     "License": "Apache-2.0",
@@ -337,7 +337,7 @@
   {
     "License": "Apache-2.0",
     "Name": "multidict",
-    "Version": "7.2.1"
+    "Version": "7.3.0"
   },
   {
     "License": "Apache-2.0",
@@ -467,7 +467,7 @@
   {
     "License": "MIT",
     "Name": "platformdirs",
-    "Version": "4.15.0"
+    "Version": "4.16.0"
   },
   {
     "License": "BSD License",
@@ -482,7 +482,7 @@
   {
     "License": "BSD-3-Clause",
     "Name": "protobuf",
-    "Version": "7.37.0"
+    "Version": "7.37.1"
   },
   {
     "License": "BSD-3-Clause",
@@ -522,7 +522,7 @@
   {
     "License": "MIT",
     "Name": "pyparsing",
-    "Version": "3.3.3"
+    "Version": "3.3.4"
   },
   {
     "License": "Apache Software License; BSD License; Dual License",
@@ -587,7 +587,7 @@
   {
     "License": "Apache License 2.0; Apache Software License",
     "Name": "s3transfer",
-    "Version": "0.19.3"
+    "Version": "0.19.4"
   },
   {
     "License": "MIT",
@@ -617,7 +617,7 @@
   {
     "License": "BSD-3-Clause",
     "Name": "starlette",
-    "Version": "1.10.0"
+    "Version": "1.11.2"
   },
   {
     "License": "MIT",
@@ -662,7 +662,7 @@
   {
     "License": "MIT",
     "Name": "urllib3",
-    "Version": "2.8.0"
+    "Version": "2.8.1"
   },
   {
     "License": "BSD-3-Clause",
