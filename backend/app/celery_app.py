@@ -107,12 +107,17 @@ def _configure_worker_logging(**kwargs):
     configure_logging(settings.log_level)
     if settings.otel_exporter_otlp_endpoint:
         try:
-            from opentelemetry._logs import get_logger_provider
-            from opentelemetry.sdk._logs import LoggingHandler
+            from opentelemetry.instrumentation.logging.handler import LoggingHandler
+            from opentelemetry.logs import get_logger_provider
 
             logging.getLogger().addHandler(LoggingHandler(logger_provider=get_logger_provider()))
         except Exception:
-            pass
+            # Don't take the worker down over log export, but don't hide it either:
+            # a silent pass here once masked an OTel API removal (SDK 1.46).
+            log.warning(
+                "Could not attach OTel LoggingHandler; worker logs won't reach the OTel pipeline",
+                exc_info=True,
+            )
 
 
 @task_prerun.connect
