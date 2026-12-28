@@ -3,9 +3,9 @@
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
   "version": 1,
-  "serialNumber": "urn:uuid:61533cd6-7353-4ba5-bb12-b4e30df5841a",
+  "serialNumber": "urn:uuid:fa78c3eb-dffe-4423-b35f-5f5ba0b196d1",
   "metadata": {
-    "timestamp": "2026-12-21T10:14:01.586Z",
+    "timestamp": "2026-12-28T04:52:06.888Z",
     "tools": {
       "components": [
         {
@@ -219,8 +219,8 @@
       "type": "library",
       "name": "react",
       "group": "@sentry",
-      "version": "11.23.0",
-      "bom-ref": "weaving-site@0.216.14|@sentry/react@11.23.0",
+      "version": "11.28.0",
+      "bom-ref": "weaving-site@0.216.14|@sentry/react@11.28.0",
       "author": "Sentry",
       "description": "Official Sentry SDK for React.js",
       "licenses": [
@@ -231,7 +231,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40sentry/react@11.23.0",
+      "purl": "pkg:npm/%40sentry/react@11.28.0",
       "externalReferences": [
         {
           "url": "git://github.com/getsentry/sentry-javascript.git",
@@ -249,12 +249,12 @@
           "comment": "as detected from PackageJson property \"bugs.url\""
         },
         {
-          "url": "https://registry.npmjs.org/@sentry/react/-/react-11.23.0.tgz",
+          "url": "https://registry.npmjs.org/@sentry/react/-/react-11.28.0.tgz",
           "type": "distribution",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "a5735a550d67298667a61ade25f8cc4d37ac1f45aea811482f7e19df2c6b276bee088d1673d03094b24de6033fc761fbd7aa2a8fc4c0a4976de32cbe48ab2917"
+              "content": "af960e6306d966e06a902b3cffa81b07d2e6e214175ae2221f794319761f8002a5284e70f75bb64ae14506cf058d192a7addb6e655ac212490c8c8af3fcb065b"
             }
           ],
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -330,8 +330,8 @@
       "type": "library",
       "name": "react-query",
       "group": "@tanstack",
-      "version": "5.108.5",
-      "bom-ref": "weaving-site@0.216.14|@tanstack/react-query@5.108.5",
+      "version": "5.108.8",
+      "bom-ref": "weaving-site@0.216.14|@tanstack/react-query@5.108.8",
       "author": "tannerlinsley",
       "description": "Hooks for managing, caching and syncing asynchronous and remote data in React",
       "licenses": [
@@ -342,7 +342,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40tanstack/react-query@5.108.5",
+      "purl": "pkg:npm/%40tanstack/react-query@5.108.8",
       "externalReferences": [
         {
           "url": "git+https://github.com/TanStack/query.git#packages/react-query",
@@ -360,12 +360,12 @@
           "comment": "as detected from PackageJson property \"bugs.url\""
         },
         {
-          "url": "https://registry.npmjs.org/@tanstack/react-query/-/react-query-5.108.5.tgz",
+          "url": "https://registry.npmjs.org/@tanstack/react-query/-/react-query-5.108.8.tgz",
           "type": "distribution",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "2dd1039c02c6ede696289d2a924754f51b13ec30accb8a78c9ea4eb066d71137e2c08fe65d07a3de4c2e14140d0cde622520bc82998907e24123b9e108fa287a"
+              "content": "491e9ac09136986ba66e8de7daa45aefb60d624300733c9eb833ee1cf8675c664d6f9578f33133db0da2f4b93dbd7170a8d53a200b8e9e44860bccad7ede5eae"
             }
           ],
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -418,8 +418,8 @@
       "type": "library",
       "name": "node",
       "group": "@types",
-      "version": "26.6.11",
-      "bom-ref": "weaving-site@0.216.14|@types/node@26.6.11",
+      "version": "26.6.12",
+      "bom-ref": "weaving-site@0.216.14|@types/node@26.6.12",
       "description": "TypeScript definitions for node",
       "licenses": [
         {
@@ -429,7 +429,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40types/node@26.6.11",
+      "purl": "pkg:npm/%40types/node@26.6.12",
       "externalReferences": [
         {
           "url": "git+https://github.com/DefinitelyTyped/DefinitelyTyped.git#types/node",
@@ -447,12 +447,12 @@
           "comment": "as detected from PackageJson property \"bugs.url\""
         },
         {
-          "url": "https://registry.npmjs.org/@types/node/-/node-26.6.11.tgz",
+          "url": "https://registry.npmjs.org/@types/node/-/node-26.6.12.tgz",
           "type": "distribution",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "b94c90d972c4cfe117877e25992dc684aae4aa7ffc154eca522291a64df8ec0b766e69cc556b2ce39cb3f1be051bfb54b66575b55ffe4d59084c8b4f44ec9e79"
+              "content": "87aeacd1e04e5377edd74887e38e6fcf9c6420dafba714ada98530aca0ec4cf952157f1ca6bf7936f3cbefffc45d1652587012e65850329fac4563b96b7b5e5e"
             }
           ],
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -528,8 +528,8 @@
       "type": "library",
       "name": "react",
       "group": "@types",
-      "version": "19.3.3",
-      "bom-ref": "weaving-site@0.216.14|@types/react@19.3.3",
+      "version": "19.3.4",
+      "bom-ref": "weaving-site@0.216.14|@types/react@19.3.4",
       "description": "TypeScript definitions for react",
       "licenses": [
         {
@@ -539,7 +539,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40types/react@19.3.3",
+      "purl": "pkg:npm/%40types/react@19.3.4",
       "externalReferences": [
         {
           "url": "git+https://github.com/DefinitelyTyped/DefinitelyTyped.git#types/react",
@@ -557,12 +557,12 @@
           "comment": "as detected from PackageJson property \"bugs.url\""
         },
         {
-          "url": "https://registry.npmjs.org/@types/react/-/react-19.3.3.tgz",
+          "url": "https://registry.npmjs.org/@types/react/-/react-19.3.4.tgz",
           "type": "distribution",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "2bcb96a49738b5e8ae38f7623f5ba68de03dac632054f897ba82fae9f712d50970053d5632a63c3ce466b9bf4569da2922cf91096eac89812cecba6afaf0e5a2"
+              "content": "4fec994e180d4d9ddf6dd8fcdaf51964c3bc26d1dde988875c785deb92e42328bcc2b5a6737acc5e042c14cd0cec0a8daa4afe03462fbe0f7e0e8e8c94ae466c"
             }
           ],
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -583,7 +583,7 @@
           "type": "library",
           "name": "csstype",
           "version": "3.2.3",
-          "bom-ref": "weaving-site@0.216.14|@types/react@19.3.3|csstype@3.2.3",
+          "bom-ref": "weaving-site@0.216.14|@types/react@19.3.4|csstype@3.2.3",
           "author": "Fredrik Nicol",
           "description": "Strict TypeScript and Flow types for style based on MDN data",
           "licenses": [
@@ -640,8 +640,8 @@
       "type": "library",
       "name": "eslint-plugin",
       "group": "@typescript-eslint",
-      "version": "8.74.0",
-      "bom-ref": "weaving-site@0.216.14|@typescript-eslint/eslint-plugin@8.74.0",
+      "version": "8.76.0",
+      "bom-ref": "weaving-site@0.216.14|@typescript-eslint/eslint-plugin@8.76.0",
       "description": "TypeScript plugin for ESLint",
       "licenses": [
         {
@@ -651,7 +651,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40typescript-eslint/eslint-plugin@8.74.0",
+      "purl": "pkg:npm/%40typescript-eslint/eslint-plugin@8.76.0",
       "externalReferences": [
         {
           "url": "git+https://github.com/typescript-eslint/typescript-eslint.git#packages/eslint-plugin",
@@ -659,7 +659,7 @@
           "comment": "as detected from PackageJson property \"repository.url\" and \"repository.directory\""
         },
         {
-          "url": "https://typescript-eslint.io/packages/eslint-plugin",
+          "url": "https://typescript-eslint.io/packages/eslint-plugin/",
           "type": "website",
           "comment": "as detected from PackageJson property \"homepage\""
         },
@@ -669,12 +669,12 @@
           "comment": "as detected from PackageJson property \"bugs.url\""
         },
         {
-          "url": "https://registry.npmjs.org/@typescript-eslint/eslint-plugin/-/eslint-plugin-8.74.0.tgz",
+          "url": "https://registry.npmjs.org/@typescript-eslint/eslint-plugin/-/eslint-plugin-8.76.0.tgz",
           "type": "distribution",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "cf7297935f959be77cd9946994ea02f3d868e117f575ae63bbab31f3fffdd869cde77d94eb60c63e31025e4915aad63322fd33a099693b7f525f667db64e8b57"
+              "content": "cd99539d905a3ed02e15c6c5b058d45390dc023e3bae7e181fa23582622df4aa96630b128d50cce92c3f1e56a1a729df5ff6b6b53bb7c9b442a947ae2cc592da"
             }
           ],
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -699,8 +699,8 @@
       "type": "library",
       "name": "parser",
       "group": "@typescript-eslint",
-      "version": "8.74.0",
-      "bom-ref": "weaving-site@0.216.14|@typescript-eslint/parser@8.74.0",
+      "version": "8.76.0",
+      "bom-ref": "weaving-site@0.216.14|@typescript-eslint/parser@8.76.0",
       "description": "An ESLint custom parser which leverages TypeScript ESTree",
       "licenses": [
         {
@@ -710,7 +710,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40typescript-eslint/parser@8.74.0",
+      "purl": "pkg:npm/%40typescript-eslint/parser@8.76.0",
       "externalReferences": [
         {
           "url": "git+https://github.com/typescript-eslint/typescript-eslint.git#packages/parser",
@@ -718,7 +718,7 @@
           "comment": "as detected from PackageJson property \"repository.url\" and \"repository.directory\""
         },
         {
-          "url": "https://typescript-eslint.io/packages/parser",
+          "url": "https://typescript-eslint.io/packages/parser/",
           "type": "website",
           "comment": "as detected from PackageJson property \"homepage\""
         },
@@ -728,12 +728,12 @@
           "comment": "as detected from PackageJson property \"bugs.url\""
         },
         {
-          "url": "https://registry.npmjs.org/@typescript-eslint/parser/-/parser-8.74.0.tgz",
+          "url": "https://registry.npmjs.org/@typescript-eslint/parser/-/parser-8.76.0.tgz",
           "type": "distribution",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "79cafc01876283b6af564c5a1dd42fc479c827f98eca588ee06bffb9617cabaf6f05ec3fcf7b1ec6a0701d4657e55aa5f8db34c38b07ea004b9080866cebc990"
+              "content": "dde18e8ec94f873ffd67e50c548ec6ff8ccf7353ec7935fa3ae7d1b43f647443b24cb3608ac000305b3fdc074c507ce282cf82767ab3ef80ac38a25c4a8ba4ea"
             }
           ],
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -1030,8 +1030,8 @@
     {
       "type": "library",
       "name": "eslint",
-      "version": "10.16.0",
-      "bom-ref": "weaving-site@0.216.14|eslint@10.16.0",
+      "version": "10.17.0",
+      "bom-ref": "weaving-site@0.216.14|eslint@10.17.0",
       "author": "Nicholas C. Zakas",
       "description": "An AST-based pattern checker for JavaScript.",
       "licenses": [
@@ -1042,7 +1042,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/eslint@10.16.0",
+      "purl": "pkg:npm/eslint@10.17.0",
       "externalReferences": [
         {
           "url": "git+https://github.com/eslint/eslint.git",
@@ -1060,12 +1060,12 @@
           "comment": "as detected from PackageJson property \"bugs.url\""
         },
         {
-          "url": "https://registry.npmjs.org/eslint/-/eslint-10.16.0.tgz",
+          "url": "https://registry.npmjs.org/eslint/-/eslint-10.17.0.tgz",
           "type": "distribution",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "5eedcf44b1bfc02699599db482413151c36a2f69965ac5d347e2e59f74a87f863d5ae03aefc7c7f61ae543c07a50dc1b4e7b0a74374160e7768f1b7271755319"
+              "content": "4753fcd5b000389eaa15b3877a309572b4cd4982645c62de09b97952fea7094989c19e55842329ffaf5a15ead5c452deda17c3d78bee74c16c23d25e2e6a0c81"
             }
           ],
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -1090,7 +1090,7 @@
           "type": "library",
           "name": "eslint-visitor-keys",
           "version": "5.0.1",
-          "bom-ref": "weaving-site@0.216.14|eslint@10.16.0|eslint-visitor-keys@5.0.1",
+          "bom-ref": "weaving-site@0.216.14|eslint@10.17.0|eslint-visitor-keys@5.0.1",
           "author": "Toru Nagashima",
           "description": "Constants and utilities about visitor keys to traverse AST.",
           "licenses": [
@@ -1149,7 +1149,7 @@
           "type": "library",
           "name": "ignore",
           "version": "5.3.2",
-          "bom-ref": "weaving-site@0.216.14|eslint@10.16.0|ignore@5.3.2",
+          "bom-ref": "weaving-site@0.216.14|eslint@10.17.0|ignore@5.3.2",
           "author": "kael",
           "description": "Ignore is a manager and filter for .gitignore rules, the one used by eslint, gitbook and many others.",
           "licenses": [
@@ -1209,10 +1209,10 @@
     {
       "type": "library",
       "name": "i18next",
-      "version": "27.2.11",
-      "bom-ref": "weaving-site@0.216.14|i18next@27.2.11",
+      "version": "27.2.15",
+      "bom-ref": "weaving-site@0.216.14|i18next@27.2.15",
       "author": "Jan Mühlemann",
-      "description": "i18next internationalization framework",
+      "description": "Your site or app in more languages. Every text in a plain file in your repo.",
       "licenses": [
         {
           "license": {
@@ -1221,7 +1221,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/i18next@27.2.11",
+      "purl": "pkg:npm/i18next@27.2.15",
       "externalReferences": [
         {
           "url": "git+https://github.com/i18next/i18next.git",
@@ -1239,12 +1239,12 @@
           "comment": "as detected from PackageJson property \"bugs.url\""
         },
         {
-          "url": "https://registry.npmjs.org/i18next/-/i18next-27.2.11.tgz",
+          "url": "https://registry.npmjs.org/i18next/-/i18next-27.2.15.tgz",
           "type": "distribution",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "795a7ddc91461e40ef4c69ec852cc30be477563d71c78175663f2ad7c0836edf637a1fdc848a4a31343d1e8f28413b348097c946442dc9293f794543d8fb28a1"
+              "content": "0ee8129663526f781a11aec79be0d9800246c7c0fa537e5f69d9006d51d3c312fa24638f5f7c92ed07e4005c31cd3865db13a8564d4249175a2dacd0ef09be5b"
             }
           ],
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -1264,8 +1264,8 @@
     {
       "type": "library",
       "name": "lucide-react",
-      "version": "1.88.0",
-      "bom-ref": "weaving-site@0.216.14|lucide-react@1.88.0",
+      "version": "1.94.0",
+      "bom-ref": "weaving-site@0.216.14|lucide-react@1.94.0",
       "author": "Eric Fennis",
       "description": "A Lucide icon library package for React applications.",
       "licenses": [
@@ -1276,7 +1276,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/lucide-react@1.88.0",
+      "purl": "pkg:npm/lucide-react@1.94.0",
       "externalReferences": [
         {
           "url": "git+https://github.com/lucide-icons/lucide.git#packages/lucide-react",
@@ -1294,12 +1294,12 @@
           "comment": "as detected from PackageJson property \"bugs.url\""
         },
         {
-          "url": "https://registry.npmjs.org/lucide-react/-/lucide-react-1.88.0.tgz",
+          "url": "https://registry.npmjs.org/lucide-react/-/lucide-react-1.94.0.tgz",
           "type": "distribution",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "91762da16e96acea29ab231da8ea20c946f52e04d0a764645edbeadcec90cf6a305fcf797e4c5a57040efde4badd3a010aaad46bf057c9de17338eddccb56ce5"
+              "content": "db893c66934a5308c5583563370cb0684e83a3bb5664d89da80936a115b1bd177cbbac553a79ab72a507a67c0025ecbbe8abf71c71996f417f7682efbae9c949"
             }
           ],
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -1471,8 +1471,8 @@
     {
       "type": "library",
       "name": "react-router-dom",
-      "version": "7.18.7",
-      "bom-ref": "weaving-site@0.216.14|react-router-dom@7.18.7",
+      "version": "7.18.8",
+      "bom-ref": "weaving-site@0.216.14|react-router-dom@7.18.8",
       "author": "Remix Software",
       "description": "Declarative routing for React web applications",
       "licenses": [
@@ -1483,7 +1483,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/react-router-dom@7.18.7",
+      "purl": "pkg:npm/react-router-dom@7.18.8",
       "externalReferences": [
         {
           "url": "git+https://github.com/remix-run/react-router.git#packages/react-router-dom",
@@ -1501,12 +1501,12 @@
           "comment": "as detected from PackageJson property \"bugs.url\""
         },
         {
-          "url": "https://registry.npmjs.org/react-router-dom/-/react-router-dom-7.18.7.tgz",
+          "url": "https://registry.npmjs.org/react-router-dom/-/react-router-dom-7.18.8.tgz",
           "type": "distribution",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "101581295d538ef49c79b008be2768c0dd017e1f4183ba79e080c1455264157cf4c0129305b94334bc54bc27b0c7f19dcd3882ed5595fcc3a35aab0b58433280"
+              "content": "b41a0ccdc176e52873ca60f632d1b053b0d9d3c3d779b83019b1d74b65594b5dd8d06866d0ad1c2b18ab7b8fd615a3f171996934524da5ae1bc9a6edea5d6c01"
             }
           ],
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -1744,8 +1744,8 @@
     {
       "type": "library",
       "name": "vite",
-      "version": "8.4.1",
-      "bom-ref": "weaving-site@0.216.14|vite@8.4.1",
+      "version": "8.4.4",
+      "bom-ref": "weaving-site@0.216.14|vite@8.4.4",
       "author": "Evan You",
       "description": "Native-ESM powered web dev build tool",
       "licenses": [
@@ -1756,7 +1756,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/vite@8.4.1",
+      "purl": "pkg:npm/vite@8.4.4",
       "externalReferences": [
         {
           "url": "git+https://github.com/vitejs/vite.git#packages/vite",
@@ -1774,12 +1774,12 @@
           "comment": "as detected from PackageJson property \"bugs.url\""
         },
         {
-          "url": "https://registry.npmjs.org/vite/-/vite-8.4.1.tgz",
+          "url": "https://registry.npmjs.org/vite/-/vite-8.4.4.tgz",
           "type": "distribution",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "d9b97c9f7f8690a04a41047c0990beb7edcdbe358204d87d4b40db7eeee1afbf898de83bd6371993bb8a17a9a8f066578c8c2cf8d97a8e1bc07c750edf6d15b9"
+              "content": "5135c0caa10145cc09368e7adab7c58ab6f10431d1260ed16d81817520ec069f94c9942a73768e5f7f4c8b481ae203d3f13d3ff70f253136830bf4536893be45"
             }
           ],
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -2014,8 +2014,8 @@
       "type": "library",
       "name": "browser",
       "group": "@sentry",
-      "version": "11.23.0",
-      "bom-ref": "weaving-site@0.216.14|@sentry/browser@11.23.0",
+      "version": "11.28.0",
+      "bom-ref": "weaving-site@0.216.14|@sentry/browser@11.28.0",
       "author": "Sentry",
       "description": "Official Sentry SDK for browsers",
       "licenses": [
@@ -2026,7 +2026,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40sentry/browser@11.23.0",
+      "purl": "pkg:npm/%40sentry/browser@11.28.0",
       "externalReferences": [
         {
           "url": "git://github.com/getsentry/sentry-javascript.git",
@@ -2044,12 +2044,12 @@
           "comment": "as detected from PackageJson property \"bugs.url\""
         },
         {
-          "url": "https://registry.npmjs.org/@sentry/browser/-/browser-11.23.0.tgz",
+          "url": "https://registry.npmjs.org/@sentry/browser/-/browser-11.28.0.tgz",
           "type": "distribution",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "d7b5d8b96a560d06e09de9e19371e3fc22f0e2ae0bf415631efd185f2736ce9e711562aed424a128ee0ec7e181085b33d9df4829cfbdb87cc17902325a6f237f"
+              "content": "2dadbfe4fb2e2c63d781c02acd41a7a795b57aa22d2c85152c604c4102298893c76bab1aa5b160aa30fa9e7baa05cb187c3e29004b98132f698ece87dfc64d5f"
             }
           ],
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -2070,8 +2070,8 @@
       "type": "library",
       "name": "conventions",
       "group": "@sentry",
-      "version": "0.37.0",
-      "bom-ref": "weaving-site@0.216.14|@sentry/conventions@0.37.0",
+      "version": "0.38.0",
+      "bom-ref": "weaving-site@0.216.14|@sentry/conventions@0.38.0",
       "licenses": [
         {
           "license": {
@@ -2080,7 +2080,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40sentry/conventions@0.37.0",
+      "purl": "pkg:npm/%40sentry/conventions@0.38.0",
       "externalReferences": [
         {
           "url": "git+https://github.com/getsentry/sentry-conventions.git",
@@ -2098,12 +2098,12 @@
           "comment": "as detected from PackageJson property \"bugs.url\""
         },
         {
-          "url": "https://registry.npmjs.org/@sentry/conventions/-/conventions-0.37.0.tgz",
+          "url": "https://registry.npmjs.org/@sentry/conventions/-/conventions-0.38.0.tgz",
           "type": "distribution",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "e5b24aefdbb5837013527f696efeefe43ac14818dcdf401ef4d9234a3e98851e8f9593bcd201f2a695e797b3ba86cba3c2e44785bf61556214035765903d5815"
+              "content": "24c8c4086f2f4516547df79bc68ab1f41568ad5774274bb8b7dc49198dc4d9500671ee3bbff0ba26eb55fb99aea045c7803af1ebc3a730569003ca8d783ff4b7"
             }
           ],
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -2124,8 +2124,8 @@
       "type": "library",
       "name": "core",
       "group": "@sentry",
-      "version": "11.23.0",
-      "bom-ref": "weaving-site@0.216.14|@sentry/core@11.23.0",
+      "version": "11.28.0",
+      "bom-ref": "weaving-site@0.216.14|@sentry/core@11.28.0",
       "author": "Sentry",
       "description": "Base implementation for all Sentry JavaScript SDKs",
       "licenses": [
@@ -2136,7 +2136,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40sentry/core@11.23.0",
+      "purl": "pkg:npm/%40sentry/core@11.28.0",
       "externalReferences": [
         {
           "url": "git://github.com/getsentry/sentry-javascript.git",
@@ -2154,12 +2154,12 @@
           "comment": "as detected from PackageJson property \"bugs.url\""
         },
         {
-          "url": "https://registry.npmjs.org/@sentry/core/-/core-11.23.0.tgz",
+          "url": "https://registry.npmjs.org/@sentry/core/-/core-11.28.0.tgz",
           "type": "distribution",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "3f79fa8062579135afca6ae82156908e4e4ef7232780b38dc474fc927f41d9e8602f2b600a2d51d30832d845557d59eb092148f4e3e46b15f867065818caf3d3"
+              "content": "21e6c5830d7dfd33cda2b2af518f46163c139cab799d26e0a1cf6a24b9ac28804cc0ca50ac208de094e303f946d2118265aacd3c3aed462ab1047feec55b1452"
             }
           ],
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -2179,8 +2179,8 @@
     {
       "type": "library",
       "name": "react-router",
-      "version": "7.18.7",
-      "bom-ref": "weaving-site@0.216.14|react-router@7.18.7",
+      "version": "7.18.8",
+      "bom-ref": "weaving-site@0.216.14|react-router@7.18.8",
       "author": "Remix Software",
       "description": "Declarative routing for React",
       "licenses": [
@@ -2191,7 +2191,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/react-router@7.18.7",
+      "purl": "pkg:npm/react-router@7.18.8",
       "externalReferences": [
         {
           "url": "git+https://github.com/remix-run/react-router.git#packages/react-router",
@@ -2209,12 +2209,12 @@
           "comment": "as detected from PackageJson property \"bugs.url\""
         },
         {
-          "url": "https://registry.npmjs.org/react-router/-/react-router-7.18.7.tgz",
+          "url": "https://registry.npmjs.org/react-router/-/react-router-7.18.8.tgz",
           "type": "distribution",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "9d797aef6145a1bca6558fd8c1ba340e795757ff955ce079a4eb2509eb95aa87a0c302fbb1abb6c8049dc86a161ef3d1c40a2a501ac08856517658b89d3ed6a3"
+              "content": "2e73e73194f2ea0311ec75a31400b7d1ca29a6fc1d2ce7cb8231b4a8291a81683995cea6c2566781fd54c485b888e363fc333dd6afaeb6d4abe30dbdf09cadb3"
             }
           ],
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -2348,8 +2348,8 @@
       "type": "library",
       "name": "query-core",
       "group": "@tanstack",
-      "version": "5.108.5",
-      "bom-ref": "weaving-site@0.216.14|@tanstack/query-core@5.108.5",
+      "version": "5.108.8",
+      "bom-ref": "weaving-site@0.216.14|@tanstack/query-core@5.108.8",
       "author": "tannerlinsley",
       "description": "The framework agnostic core that powers TanStack Query",
       "licenses": [
@@ -2360,7 +2360,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40tanstack/query-core@5.108.5",
+      "purl": "pkg:npm/%40tanstack/query-core@5.108.8",
       "externalReferences": [
         {
           "url": "git+https://github.com/TanStack/query.git#packages/query-core",
@@ -2378,12 +2378,12 @@
           "comment": "as detected from PackageJson property \"bugs.url\""
         },
         {
-          "url": "https://registry.npmjs.org/@tanstack/query-core/-/query-core-5.108.5.tgz",
+          "url": "https://registry.npmjs.org/@tanstack/query-core/-/query-core-5.108.8.tgz",
           "type": "distribution",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "8dd471bdd5e733e0679b046d2948de49e30bfd3aa2fcdc1ee2dccc7bd3ad9d00193460deddf8b65b639e0b74e3d6fefba3906d38425082330a5d5cfe38ec4a15"
+              "content": "a00a72b7344d104553a3e740f9ad2f5b2845c90e68842a3fe1e9fa9926e6ea901d7c1d63b765009489dd7d05dd688ca2ba9f510bc73991ded4a11cd0a9059491"
             }
           ],
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -2514,8 +2514,8 @@
       "type": "library",
       "name": "scope-manager",
       "group": "@typescript-eslint",
-      "version": "8.74.0",
-      "bom-ref": "weaving-site@0.216.14|@typescript-eslint/scope-manager@8.74.0",
+      "version": "8.76.0",
+      "bom-ref": "weaving-site@0.216.14|@typescript-eslint/scope-manager@8.76.0",
       "description": "TypeScript scope analyser for ESLint",
       "licenses": [
         {
@@ -2525,7 +2525,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40typescript-eslint/scope-manager@8.74.0",
+      "purl": "pkg:npm/%40typescript-eslint/scope-manager@8.76.0",
       "externalReferences": [
         {
           "url": "git+https://github.com/typescript-eslint/typescript-eslint.git#packages/scope-manager",
@@ -2533,7 +2533,7 @@
           "comment": "as detected from PackageJson property \"repository.url\" and \"repository.directory\""
         },
         {
-          "url": "https://typescript-eslint.io/packages/scope-manager",
+          "url": "https://typescript-eslint.io/packages/scope-manager/",
           "type": "website",
           "comment": "as detected from PackageJson property \"homepage\""
         },
@@ -2543,12 +2543,12 @@
           "comment": "as detected from PackageJson property \"bugs.url\""
         },
         {
-          "url": "https://registry.npmjs.org/@typescript-eslint/scope-manager/-/scope-manager-8.74.0.tgz",
+          "url": "https://registry.npmjs.org/@typescript-eslint/scope-manager/-/scope-manager-8.76.0.tgz",
           "type": "distribution",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "92939da6ee02a56379537f28c777fbdbb0f059106d500561c9426da930587b981fdb0628c5a73b3e028fd78b71af137b20256d72394b7738ea7d18294a70cabd"
+              "content": "2956ec99ed597f8925658abfd60cc4dc9da3b44fe4df816b16ffc5c7b8a5eb64a421a2fe77e9cc38a0caf1f7b8c2e683a5c005316b15e6565078276957a00a7c"
             }
           ],
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -2573,8 +2573,8 @@
       "type": "library",
       "name": "type-utils",
       "group": "@typescript-eslint",
-      "version": "8.74.0",
-      "bom-ref": "weaving-site@0.216.14|@typescript-eslint/type-utils@8.74.0",
+      "version": "8.76.0",
+      "bom-ref": "weaving-site@0.216.14|@typescript-eslint/type-utils@8.76.0",
       "description": "Type utilities for working with TypeScript + ESLint together",
       "licenses": [
         {
@@ -2584,7 +2584,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40typescript-eslint/type-utils@8.74.0",
+      "purl": "pkg:npm/%40typescript-eslint/type-utils@8.76.0",
       "externalReferences": [
         {
           "url": "git+https://github.com/typescript-eslint/typescript-eslint.git#packages/type-utils",
@@ -2602,12 +2602,12 @@
           "comment": "as detected from PackageJson property \"bugs.url\""
         },
         {
-          "url": "https://registry.npmjs.org/@typescript-eslint/type-utils/-/type-utils-8.74.0.tgz",
+          "url": "https://registry.npmjs.org/@typescript-eslint/type-utils/-/type-utils-8.76.0.tgz",
           "type": "distribution",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "095dd8de56bc97717d00d7f171fa604928908094dee0878b128655e0efe0716f3a520a7c5fa48a890d2f9be41e81769121b6c33289196521770350a0894fe43f"
+              "content": "260d52b3183a03022ff681c9dca8c7d943ccd344b00a0e39eecd9c57145c76cb84e8c875b9f7694609e33a5a4a35a8ad7d41c870fadebb55150f66615592e212"
             }
           ],
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -2632,8 +2632,8 @@
       "type": "library",
       "name": "utils",
       "group": "@typescript-eslint",
-      "version": "8.74.0",
-      "bom-ref": "weaving-site@0.216.14|@typescript-eslint/utils@8.74.0",
+      "version": "8.76.0",
+      "bom-ref": "weaving-site@0.216.14|@typescript-eslint/utils@8.76.0",
       "description": "Utilities for working with TypeScript + ESLint together",
       "licenses": [
         {
@@ -2643,7 +2643,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40typescript-eslint/utils@8.74.0",
+      "purl": "pkg:npm/%40typescript-eslint/utils@8.76.0",
       "externalReferences": [
         {
           "url": "git+https://github.com/typescript-eslint/typescript-eslint.git#packages/utils",
@@ -2651,7 +2651,7 @@
           "comment": "as detected from PackageJson property \"repository.url\" and \"repository.directory\""
         },
         {
-          "url": "https://typescript-eslint.io/packages/utils",
+          "url": "https://typescript-eslint.io/packages/utils/",
           "type": "website",
           "comment": "as detected from PackageJson property \"homepage\""
         },
@@ -2661,12 +2661,12 @@
           "comment": "as detected from PackageJson property \"bugs.url\""
         },
         {
-          "url": "https://registry.npmjs.org/@typescript-eslint/utils/-/utils-8.74.0.tgz",
+          "url": "https://registry.npmjs.org/@typescript-eslint/utils/-/utils-8.76.0.tgz",
           "type": "distribution",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "2295973f15d7a26cf1c9372f8e16497b181dbed4d1d53a282c03e9bb1cda1aa43c047965d657f862ca7f05313f9745394c9fb1d63ec1e1b10cf292d1aef63e5c"
+              "content": "8c5882b5e83df0b6cc5c19861bdff92ca776a3d62b334df4333bf1493ea658021971508022a22a5aaf51dce8548a09415ae8e7e03570262779746dc07dc92aea"
             }
           ],
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -2691,8 +2691,8 @@
       "type": "library",
       "name": "visitor-keys",
       "group": "@typescript-eslint",
-      "version": "8.74.0",
-      "bom-ref": "weaving-site@0.216.14|@typescript-eslint/visitor-keys@8.74.0",
+      "version": "8.76.0",
+      "bom-ref": "weaving-site@0.216.14|@typescript-eslint/visitor-keys@8.76.0",
       "description": "Visitor keys used to help traverse the TypeScript-ESTree AST",
       "licenses": [
         {
@@ -2702,7 +2702,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40typescript-eslint/visitor-keys@8.74.0",
+      "purl": "pkg:npm/%40typescript-eslint/visitor-keys@8.76.0",
       "externalReferences": [
         {
           "url": "git+https://github.com/typescript-eslint/typescript-eslint.git#packages/visitor-keys",
@@ -2720,12 +2720,12 @@
           "comment": "as detected from PackageJson property \"bugs.url\""
         },
         {
-          "url": "https://registry.npmjs.org/@typescript-eslint/visitor-keys/-/visitor-keys-8.74.0.tgz",
+          "url": "https://registry.npmjs.org/@typescript-eslint/visitor-keys/-/visitor-keys-8.76.0.tgz",
           "type": "distribution",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "5d26663ad3146d608120cfb604ad77e05c8c1719a5975996da63cb93f3d2c18418cc620f320240a8bf76f54e2a5d58b32efed7ab96fbaf8d7fa3b3a66eec24d2"
+              "content": "e94a7018df864491da6feba5b5f0737cacd43192f8c9a4405af72966dfe5f196af148b4f2f6e6cf9cf8d9a1928765be78169af55cad6306ebf83e6910a54268e"
             }
           ],
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -2750,7 +2750,7 @@
           "type": "library",
           "name": "eslint-visitor-keys",
           "version": "5.0.1",
-          "bom-ref": "weaving-site@0.216.14|@typescript-eslint/visitor-keys@8.74.0|eslint-visitor-keys@5.0.1",
+          "bom-ref": "weaving-site@0.216.14|@typescript-eslint/visitor-keys@8.76.0|eslint-visitor-keys@5.0.1",
           "author": "Toru Nagashima",
           "description": "Constants and utilities about visitor keys to traverse AST.",
           "licenses": [
@@ -2984,8 +2984,8 @@
       "type": "library",
       "name": "types",
       "group": "@typescript-eslint",
-      "version": "8.74.0",
-      "bom-ref": "weaving-site@0.216.14|@typescript-eslint/types@8.74.0",
+      "version": "8.76.0",
+      "bom-ref": "weaving-site@0.216.14|@typescript-eslint/types@8.76.0",
       "description": "Types for the TypeScript-ESTree AST spec",
       "licenses": [
         {
@@ -2995,7 +2995,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40typescript-eslint/types@8.74.0",
+      "purl": "pkg:npm/%40typescript-eslint/types@8.76.0",
       "externalReferences": [
         {
           "url": "git+https://github.com/typescript-eslint/typescript-eslint.git#packages/types",
@@ -3013,12 +3013,12 @@
           "comment": "as detected from PackageJson property \"bugs.url\""
         },
         {
-          "url": "https://registry.npmjs.org/@typescript-eslint/types/-/types-8.74.0.tgz",
+          "url": "https://registry.npmjs.org/@typescript-eslint/types/-/types-8.76.0.tgz",
           "type": "distribution",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "3299ccac90953693f58952fc3621e4419810a883011f97b00c650f061d69a905f016d3058ec975334dd07183d79afeacb42284885d0f37b0866d4d596d717310"
+              "content": "db88726979ba7cdb92bb4bec7f246e85546a87411594a12ed1c4acc1c0b6fa3ff54f066012488feee6c4faef43e0d44ed07c94a5d0bf23a2be06b15f1b8554fa"
             }
           ],
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -3043,8 +3043,8 @@
       "type": "library",
       "name": "typescript-estree",
       "group": "@typescript-eslint",
-      "version": "8.74.0",
-      "bom-ref": "weaving-site@0.216.14|@typescript-eslint/typescript-estree@8.74.0",
+      "version": "8.76.0",
+      "bom-ref": "weaving-site@0.216.14|@typescript-eslint/typescript-estree@8.76.0",
       "description": "A parser that converts TypeScript source code into an ESTree compatible form",
       "licenses": [
         {
@@ -3054,7 +3054,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40typescript-eslint/typescript-estree@8.74.0",
+      "purl": "pkg:npm/%40typescript-eslint/typescript-estree@8.76.0",
       "externalReferences": [
         {
           "url": "git+https://github.com/typescript-eslint/typescript-eslint.git#packages/typescript-estree",
@@ -3062,7 +3062,7 @@
           "comment": "as detected from PackageJson property \"repository.url\" and \"repository.directory\""
         },
         {
-          "url": "https://typescript-eslint.io/packages/typescript-estree",
+          "url": "https://typescript-eslint.io/packages/typescript-estree/",
           "type": "website",
           "comment": "as detected from PackageJson property \"homepage\""
         },
@@ -3072,12 +3072,12 @@
           "comment": "as detected from PackageJson property \"bugs.url\""
         },
         {
-          "url": "https://registry.npmjs.org/@typescript-eslint/typescript-estree/-/typescript-estree-8.74.0.tgz",
+          "url": "https://registry.npmjs.org/@typescript-eslint/typescript-estree/-/typescript-estree-8.76.0.tgz",
           "type": "distribution",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "c0bdf8f24ea5f760cd1be90f3f9ad5a4ac0d068cfb6b7c51672dd33ca735bb2990b6d77bbbb81c32fdde10d99cba1e028c2e263b71533340d8b2d1573320cbbb"
+              "content": "10c344b7b6ab3bd2c17f649309eac43ae126c3c30f748b772c30406ef3ccdf0e2f4ab268982b68ea9da467840652f3c7f1d115f3a1721cb799e61109dd8a23ee"
             }
           ],
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -4092,8 +4092,8 @@
       "type": "library",
       "name": "estree",
       "group": "@types",
-      "version": "1.0.9",
-      "bom-ref": "weaving-site@0.216.14|@types/estree@1.0.9",
+      "version": "1.0.11",
+      "bom-ref": "weaving-site@0.216.14|@types/estree@1.0.11",
       "description": "TypeScript definitions for estree",
       "licenses": [
         {
@@ -4103,7 +4103,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40types/estree@1.0.9",
+      "purl": "pkg:npm/%40types/estree@1.0.11",
       "externalReferences": [
         {
           "url": "git+https://github.com/DefinitelyTyped/DefinitelyTyped.git#types/estree",
@@ -4121,12 +4121,12 @@
           "comment": "as detected from PackageJson property \"bugs.url\""
         },
         {
-          "url": "https://registry.npmjs.org/@types/estree/-/estree-1.0.9.tgz",
+          "url": "https://registry.npmjs.org/@types/estree/-/estree-1.0.11.tgz",
           "type": "distribution",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "1a174f832d5e978fc898fd395f4e54c38730dbf33ddc10949a712f599352b650b310a304e05924f98a680393a21cd426a12ec269f6fc5dadcfc9af26d50af37a"
+              "content": "60174d7b925c8d8474b0f8495b54087910a6235d58858bda46e182b3df9609e4d36fe6216f6044d9731ee7fc00a85d7414ae60dfeab53c38500017d3eda5f482"
             }
           ],
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -4319,8 +4319,8 @@
     {
       "type": "library",
       "name": "eslint-scope",
-      "version": "9.1.2",
-      "bom-ref": "weaving-site@0.216.14|eslint-scope@9.1.2",
+      "version": "9.1.3",
+      "bom-ref": "weaving-site@0.216.14|eslint-scope@9.1.3",
       "description": "ECMAScript scope analyzer for ESLint",
       "licenses": [
         {
@@ -4330,7 +4330,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/eslint-scope@9.1.2",
+      "purl": "pkg:npm/eslint-scope@9.1.3",
       "externalReferences": [
         {
           "url": "git+https://github.com/eslint/js.git#packages/eslint-scope",
@@ -4348,12 +4348,12 @@
           "comment": "as detected from PackageJson property \"bugs.url\""
         },
         {
-          "url": "https://registry.npmjs.org/eslint-scope/-/eslint-scope-9.1.2.tgz",
+          "url": "https://registry.npmjs.org/eslint-scope/-/eslint-scope-9.1.3.tgz",
           "type": "distribution",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "c52f741f9d5c2b0d2396dc66be61f2d886a2d4b22aadf6f0e7b6fbf70fc9ecc7ef0df90890567e923eb30b7063b54c21d79d07b1249dc5765cb2ebfbda688315"
+              "content": "db1729c21666d3adc64de8adc058d033d0177c214235525531bbc298d6c5b351fe43c453c7f5641f71ef7ef0e60c0be0df18938524ea67b5dc4ccb0bb077e2b5"
             }
           ],
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -5405,8 +5405,8 @@
     {
       "type": "library",
       "name": "postcss",
-      "version": "8.5.34",
-      "bom-ref": "weaving-site@0.216.14|postcss@8.5.34",
+      "version": "8.5.35",
+      "bom-ref": "weaving-site@0.216.14|postcss@8.5.35",
       "author": "Andrey Sitnik",
       "description": "Tool for transforming styles with JS plugins",
       "licenses": [
@@ -5417,7 +5417,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/postcss@8.5.34",
+      "purl": "pkg:npm/postcss@8.5.35",
       "externalReferences": [
         {
           "url": "git+https://github.com/postcss/postcss.git",
@@ -5435,12 +5435,12 @@
           "comment": "as detected from PackageJson property \"bugs.url\""
         },
         {
-          "url": "https://registry.npmjs.org/postcss/-/postcss-8.5.34.tgz",
+          "url": "https://registry.npmjs.org/postcss/-/postcss-8.5.35.tgz",
           "type": "distribution",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "3f54338f45d766331d6bbe02eea8959c11bdd1428d6f235400e7904415bc5fadd1b08315e7b81ebd1aa39e410b770b59fd2dbfb90164b09866c2e37cc5284b3f"
+              "content": "05c3b60084eb99c2cc4fd13a78f31e3c5d9bf3320eddb0d0af07288e7099167709d15e5c7484d2d3d4ce493ee68f5c26fe508230f9b0918517de4639cdd2e27c"
             }
           ],
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -5464,8 +5464,8 @@
     {
       "type": "library",
       "name": "rolldown",
-      "version": "1.3.4",
-      "bom-ref": "weaving-site@0.216.14|rolldown@1.3.4",
+      "version": "1.5.1",
+      "bom-ref": "weaving-site@0.216.14|rolldown@1.5.1",
       "description": "Fast JavaScript/TypeScript bundler in Rust with Rollup-compatible API.",
       "licenses": [
         {
@@ -5475,7 +5475,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/rolldown@1.3.4",
+      "purl": "pkg:npm/rolldown@1.5.1",
       "externalReferences": [
         {
           "url": "git+https://github.com/rolldown/rolldown.git#packages/rolldown",
@@ -5493,12 +5493,12 @@
           "comment": "as detected from PackageJson property \"bugs.url\""
         },
         {
-          "url": "https://registry.npmjs.org/rolldown/-/rolldown-1.3.4.tgz",
+          "url": "https://registry.npmjs.org/rolldown/-/rolldown-1.5.1.tgz",
           "type": "distribution",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "a76aeae1b7c1985d0ceb2691f3e03cf5f6e4050ca7648d9fc545b81b4edeabd92972d024a68eeae416785f8328e1767b1c744ebb7ddc5fd3dea2950537abbed9"
+              "content": "296cadd137d82a685d9c6424d7e7d74f6296ac7e9bc1d04bde16d4938a2bda103934ede955a292638f74e42c339ed662d695c8a7db5c28d6b3be2aa59b4240c1"
             }
           ],
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -6291,8 +6291,8 @@
       "type": "library",
       "name": "browser-utils",
       "group": "@sentry",
-      "version": "11.23.0",
-      "bom-ref": "weaving-site@0.216.14|@sentry/browser-utils@11.23.0",
+      "version": "11.28.0",
+      "bom-ref": "weaving-site@0.216.14|@sentry/browser-utils@11.28.0",
       "author": "Sentry",
       "description": "Browser Utilities for all Sentry JavaScript SDKs",
       "licenses": [
@@ -6303,7 +6303,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40sentry/browser-utils@11.23.0",
+      "purl": "pkg:npm/%40sentry/browser-utils@11.28.0",
       "externalReferences": [
         {
           "url": "git://github.com/getsentry/sentry-javascript.git",
@@ -6321,12 +6321,12 @@
           "comment": "as detected from PackageJson property \"bugs.url\""
         },
         {
-          "url": "https://registry.npmjs.org/@sentry/browser-utils/-/browser-utils-11.23.0.tgz",
+          "url": "https://registry.npmjs.org/@sentry/browser-utils/-/browser-utils-11.28.0.tgz",
           "type": "distribution",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "7f3058858f2e4a36c33dd5c1f1ad926078022e00d9d36fd0de770166906d2ccb58bddc4616346737bb982913e8e7ad80552228a6bb0532508223ff0bc10eec5f"
+              "content": "4ac97bea6f5c0b24af6b7b2db4d7dc5ae40f9261dfc66a011b4d13223a5c682a5a939fad1a74c6cb8fc33effa81184e97ffcd8faa2fb81033818cb67bbf823c5"
             }
           ],
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -6347,8 +6347,8 @@
       "type": "library",
       "name": "feedback",
       "group": "@sentry",
-      "version": "11.23.0",
-      "bom-ref": "weaving-site@0.216.14|@sentry/feedback@11.23.0",
+      "version": "11.28.0",
+      "bom-ref": "weaving-site@0.216.14|@sentry/feedback@11.28.0",
       "author": "Sentry",
       "description": "Sentry SDK integration for user feedback",
       "licenses": [
@@ -6359,7 +6359,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40sentry/feedback@11.23.0",
+      "purl": "pkg:npm/%40sentry/feedback@11.28.0",
       "externalReferences": [
         {
           "url": "git://github.com/getsentry/sentry-javascript.git",
@@ -6377,12 +6377,12 @@
           "comment": "as detected from PackageJson property \"bugs.url\""
         },
         {
-          "url": "https://registry.npmjs.org/@sentry/feedback/-/feedback-11.23.0.tgz",
+          "url": "https://registry.npmjs.org/@sentry/feedback/-/feedback-11.28.0.tgz",
           "type": "distribution",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "87f611cbb461f67685b66df54918873ca781ccc0bc100b2f90b0426423c0b29af87672a0a69b06e0367f51ef4782aecd9ba6fa5228ab5fc90d09be6cf511a94f"
+              "content": "412b05705eb3a1cdb7680a476be4eb8d6eadb4ca98df5f48297cdb5ce871d2abc521d5c020267a051f84cdb350bc52dcc408fb94d9a11b1a54e9e5fba4ac4b12"
             }
           ],
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -6403,8 +6403,8 @@
       "type": "library",
       "name": "replay-canvas",
       "group": "@sentry",
-      "version": "11.23.0",
-      "bom-ref": "weaving-site@0.216.14|@sentry/replay-canvas@11.23.0",
+      "version": "11.28.0",
+      "bom-ref": "weaving-site@0.216.14|@sentry/replay-canvas@11.28.0",
       "author": "Sentry",
       "description": "Replay canvas integration",
       "licenses": [
@@ -6415,7 +6415,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40sentry/replay-canvas@11.23.0",
+      "purl": "pkg:npm/%40sentry/replay-canvas@11.28.0",
       "externalReferences": [
         {
           "url": "git+https://github.com/getsentry/sentry-javascript.git",
@@ -6433,12 +6433,12 @@
           "comment": "as detected from PackageJson property \"bugs.url\""
         },
         {
-          "url": "https://registry.npmjs.org/@sentry/replay-canvas/-/replay-canvas-11.23.0.tgz",
+          "url": "https://registry.npmjs.org/@sentry/replay-canvas/-/replay-canvas-11.28.0.tgz",
           "type": "distribution",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "fc02c436575334236ba9eb915f985d689dc28bec8a0bc9bd5e6a9bc4315e5bb159e32c620559a10079c2b3472e403cd93437f55c387236469506035e1cf6c802"
+              "content": "e130b32379333092c54ede2267f7422d285ca69a97e70e0ee2fed228ccc069f90803f7c3a5f458b68f68ada88581dafa9c56833e08ac794d02d0f9a9959fcaca"
             }
           ],
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -6459,8 +6459,8 @@
       "type": "library",
       "name": "replay",
       "group": "@sentry",
-      "version": "11.23.0",
-      "bom-ref": "weaving-site@0.216.14|@sentry/replay@11.23.0",
+      "version": "11.28.0",
+      "bom-ref": "weaving-site@0.216.14|@sentry/replay@11.28.0",
       "author": "Sentry",
       "description": "User replays for Sentry",
       "licenses": [
@@ -6471,7 +6471,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40sentry/replay@11.23.0",
+      "purl": "pkg:npm/%40sentry/replay@11.28.0",
       "externalReferences": [
         {
           "url": "git+https://github.com/getsentry/sentry-javascript.git",
@@ -6489,12 +6489,12 @@
           "comment": "as detected from PackageJson property \"bugs.url\""
         },
         {
-          "url": "https://registry.npmjs.org/@sentry/replay/-/replay-11.23.0.tgz",
+          "url": "https://registry.npmjs.org/@sentry/replay/-/replay-11.28.0.tgz",
           "type": "distribution",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "e3b2a561adb687c1f64837f15bda198ffa706b7fcbd62e776d9bd9da8628d5997c3fb2f1b5660978c7d5e095ddb99c3beda7abe2f6663a862d9c19cf149080b8"
+              "content": "0526cbb6309d8f91f596a8bde538ea7942aa9d5e6ebace338623ce64f4e9055f593c810e9f6baeb916c24205780c1a099c9358c5092f66271881fc96e12d7bf2"
             }
           ],
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -6790,8 +6790,8 @@
     {
       "type": "library",
       "name": "source-map-js",
-      "version": "1.2.4",
-      "bom-ref": "weaving-site@0.216.14|source-map-js@1.2.4",
+      "version": "1.3.0",
+      "bom-ref": "weaving-site@0.216.14|source-map-js@1.3.0",
       "author": "Valentin 7rulnik Semirulnik",
       "description": "Generates and consumes source maps",
       "licenses": [
@@ -6802,7 +6802,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/source-map-js@1.2.4",
+      "purl": "pkg:npm/source-map-js@1.3.0",
       "externalReferences": [
         {
           "url": "git+https://github.com/7rulnik/source-map-js.git",
@@ -6820,12 +6820,12 @@
           "comment": "as detected from PackageJson property \"bugs.url\""
         },
         {
-          "url": "https://registry.npmjs.org/source-map-js/-/source-map-js-1.2.4.tgz",
+          "url": "https://registry.npmjs.org/source-map-js/-/source-map-js-1.3.0.tgz",
           "type": "distribution",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "27b66332f1ddf4ed5f713ff9574f5059a69297605b5b1dc5e8ed3cb2975ef3635a99ff540741b145520f88d6d5b1d2a4a22cc7892a53a1da37be9d9b032f7530"
+              "content": "a5d5157c859c2b490280af37d626ea9190dc2fb23dce58e33aed134059c0f9f890eb2d4262a601ed19133871cee39146320e4ffccbe4ffee13a10ee001800be5"
             }
           ],
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -7273,8 +7273,8 @@
       "type": "library",
       "name": "project-service",
       "group": "@typescript-eslint",
-      "version": "8.74.0",
-      "bom-ref": "weaving-site@0.216.14|@typescript-eslint/project-service@8.74.0",
+      "version": "8.76.0",
+      "bom-ref": "weaving-site@0.216.14|@typescript-eslint/project-service@8.76.0",
       "description": "Standalone TypeScript project service wrapper for linting.",
       "licenses": [
         {
@@ -7284,7 +7284,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40typescript-eslint/project-service@8.74.0",
+      "purl": "pkg:npm/%40typescript-eslint/project-service@8.76.0",
       "externalReferences": [
         {
           "url": "git+https://github.com/typescript-eslint/typescript-eslint.git#packages/project-service",
@@ -7302,12 +7302,12 @@
           "comment": "as detected from PackageJson property \"bugs.url\""
         },
         {
-          "url": "https://registry.npmjs.org/@typescript-eslint/project-service/-/project-service-8.74.0.tgz",
+          "url": "https://registry.npmjs.org/@typescript-eslint/project-service/-/project-service-8.76.0.tgz",
           "type": "distribution",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "cff9b29ae13e26511e48522fdcca3bd04be01b5673ef81e5d080df1317d7bad01100ff37e1bb7e329a530fb9950309993b419dc5d3808b48db4da9bbe3d787ea"
+              "content": "da06e88f939d6674b2f1f6b5f2875af53ab50a2d766e4112d73288d42192ddada31d668541b960950747ea36eea4ea7b79d11c121ac41b8674dcd697e33115a6"
             }
           ],
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -7332,8 +7332,8 @@
       "type": "library",
       "name": "tsconfig-utils",
       "group": "@typescript-eslint",
-      "version": "8.74.0",
-      "bom-ref": "weaving-site@0.216.14|@typescript-eslint/tsconfig-utils@8.74.0",
+      "version": "8.76.0",
+      "bom-ref": "weaving-site@0.216.14|@typescript-eslint/tsconfig-utils@8.76.0",
       "description": "Utilities for collecting TSConfigs for linting scenarios.",
       "licenses": [
         {
@@ -7343,7 +7343,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40typescript-eslint/tsconfig-utils@8.74.0",
+      "purl": "pkg:npm/%40typescript-eslint/tsconfig-utils@8.76.0",
       "externalReferences": [
         {
           "url": "git+https://github.com/typescript-eslint/typescript-eslint.git#packages/tsconfig-utils",
@@ -7361,12 +7361,12 @@
           "comment": "as detected from PackageJson property \"bugs.url\""
         },
         {
-          "url": "https://registry.npmjs.org/@typescript-eslint/tsconfig-utils/-/tsconfig-utils-8.74.0.tgz",
+          "url": "https://registry.npmjs.org/@typescript-eslint/tsconfig-utils/-/tsconfig-utils-8.76.0.tgz",
           "type": "distribution",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "a74ef002e692e818c26203925ca262e1886f4e701fedf886dfb7bd4c77299d869012dd908934d86562b05053607918b2c2232e75ace1ce075d022ad9d06807b5"
+              "content": "60c7ea158c8bf8aed7fb21369fe3538036dcb5d49f6541785a401bd0a505b24758e7d252c4b59f7acec7f3dd6846c0e751b1b644947720ecbf92b3a552cbebe0"
             }
           ],
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -8902,119 +8902,6 @@
     },
     {
       "type": "library",
-      "name": "esrecurse",
-      "group": "@types",
-      "version": "4.3.1",
-      "bom-ref": "weaving-site@0.216.14|@types/esrecurse@4.3.1",
-      "description": "TypeScript definitions for esrecurse",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT",
-            "acknowledgement": "declared"
-          }
-        }
-      ],
-      "purl": "pkg:npm/%40types/esrecurse@4.3.1",
-      "externalReferences": [
-        {
-          "url": "git+https://github.com/DefinitelyTyped/DefinitelyTyped.git#types/esrecurse",
-          "type": "vcs",
-          "comment": "as detected from PackageJson property \"repository.url\" and \"repository.directory\""
-        },
-        {
-          "url": "https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/esrecurse",
-          "type": "website",
-          "comment": "as detected from PackageJson property \"homepage\""
-        },
-        {
-          "url": "https://github.com/DefinitelyTyped/DefinitelyTyped/issues",
-          "type": "issue-tracker",
-          "comment": "as detected from PackageJson property \"bugs.url\""
-        },
-        {
-          "url": "https://registry.npmjs.org/@types/esrecurse/-/esrecurse-4.3.1.tgz",
-          "type": "distribution",
-          "hashes": [
-            {
-              "alg": "SHA-512",
-              "content": "c490406c389fa398697df0c1b8797463ccb0b306e2029fd68bb63f1ad0204a5672200069a72babc55b9e38f13c2d440ec5d9608ba66a71eeeea04a6a3537a253"
-            }
-          ],
-          "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
-        }
-      ],
-      "properties": [
-        {
-          "name": "cdx:npm:package:development",
-          "value": "true"
-        },
-        {
-          "name": "cdx:npm:package:path",
-          "value": "node_modules/@types/esrecurse"
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "name": "esrecurse",
-      "version": "4.3.0",
-      "bom-ref": "weaving-site@0.216.14|esrecurse@4.3.0",
-      "description": "ECMAScript AST recursive visitor",
-      "licenses": [
-        {
-          "license": {
-            "id": "BSD-2-Clause",
-            "acknowledgement": "declared"
-          }
-        }
-      ],
-      "purl": "pkg:npm/esrecurse@4.3.0",
-      "externalReferences": [
-        {
-          "url": "git+https://github.com/estools/esrecurse.git",
-          "type": "vcs",
-          "comment": "as detected from PackageJson property \"repository.url\""
-        },
-        {
-          "url": "https://github.com/estools/esrecurse",
-          "type": "website",
-          "comment": "as detected from PackageJson property \"homepage\""
-        },
-        {
-          "url": "https://github.com/estools/esrecurse/issues",
-          "type": "issue-tracker",
-          "comment": "as detected from PackageJson property \"bugs.url\""
-        },
-        {
-          "url": "https://registry.npmjs.org/esrecurse/-/esrecurse-4.3.0.tgz",
-          "type": "distribution",
-          "hashes": [
-            {
-              "alg": "SHA-512",
-              "content": "2a67ca2f76fa1be457bcff0dd6faf74ead642ffa021609f63585c4b6a3fcfcbde929aa540381bc70555aa05dd2537db7083e17ca947f7df8a81e692d8bafd36a"
-            }
-          ],
-          "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
-        }
-      ],
-      "properties": [
-        {
-          "name": "cdx:npm:package:constraint:engine:node",
-          "value": ">=4.0"
-        },
-        {
-          "name": "cdx:npm:package:development",
-          "value": "true"
-        },
-        {
-          "name": "cdx:npm:package:path",
-          "value": "node_modules/esrecurse"
-        }
-      ]
-    },
-    {
-      "type": "library",
       "name": "estraverse",
       "version": "5.3.0",
       "bom-ref": "weaving-site@0.216.14|estraverse@5.3.0",
@@ -9978,8 +9865,8 @@
       "type": "library",
       "name": "types",
       "group": "@oxc-project",
-      "version": "0.160.0",
-      "bom-ref": "weaving-site@0.216.14|@oxc-project/types@0.160.0",
+      "version": "0.163.0",
+      "bom-ref": "weaving-site@0.216.14|@oxc-project/types@0.163.0",
       "author": "Boshen and oxc contributors",
       "description": "Types for Oxc AST nodes",
       "licenses": [
@@ -9990,7 +9877,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40oxc-project/types@0.160.0",
+      "purl": "pkg:npm/%40oxc-project/types@0.163.0",
       "externalReferences": [
         {
           "url": "git+https://github.com/oxc-project/oxc.git#npm/oxc-types",
@@ -10008,12 +9895,12 @@
           "comment": "as detected from PackageJson property \"bugs.url\""
         },
         {
-          "url": "https://registry.npmjs.org/@oxc-project/types/-/types-0.160.0.tgz",
+          "url": "https://registry.npmjs.org/@oxc-project/types/-/types-0.163.0.tgz",
           "type": "distribution",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "830e24f6cc849a77246ce830d80d855354c10dd5fd85fc15f63127fee8a8eb9a60b8fcf05a25d04b738824330486ff66d3ab63f578847ba4680f4600f8b82b78"
+              "content": "aa1ae75ff09a01ee619837f345e5a96627c9ee127b85f4780a1b03177e791a3ca8400263076c17cb9685bc9aa9342bb5b047af50ee3944497b260b45d57fb2f3"
             }
           ],
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -10034,8 +9921,8 @@
       "type": "library",
       "name": "binding-linux-x64-gnu",
       "group": "@rolldown",
-      "version": "1.3.4",
-      "bom-ref": "weaving-site@0.216.14|@rolldown/binding-linux-x64-gnu@1.3.4",
+      "version": "1.5.1",
+      "bom-ref": "weaving-site@0.216.14|@rolldown/binding-linux-x64-gnu@1.5.1",
       "description": "Fast JavaScript/TypeScript bundler in Rust with Rollup-compatible API.",
       "scope": "optional",
       "licenses": [
@@ -10046,7 +9933,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40rolldown/binding-linux-x64-gnu@1.3.4",
+      "purl": "pkg:npm/%40rolldown/binding-linux-x64-gnu@1.5.1",
       "externalReferences": [
         {
           "url": "git+https://github.com/rolldown/rolldown.git#packages/rolldown",
@@ -10064,12 +9951,12 @@
           "comment": "as detected from PackageJson property \"bugs.url\""
         },
         {
-          "url": "https://registry.npmjs.org/@rolldown/binding-linux-x64-gnu/-/binding-linux-x64-gnu-1.3.4.tgz",
+          "url": "https://registry.npmjs.org/@rolldown/binding-linux-x64-gnu/-/binding-linux-x64-gnu-1.5.1.tgz",
           "type": "distribution",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "5bd986b536b4c387d687c44b30d3f268486172ea947ced3b4382356c17383c330d83b8104b0d323d0350dc3d2ac1b917c316f22f862b23373c9fa935bee144c5"
+              "content": "cb3052df37b35b624dcf6afbc9a30d69f7b903a6c9f939e8fd968a3ec34317a2a8728afb2a6f87a26f8e04ec34d05c2dc1f153eddd2e2254feed2f324fe0f8e5"
             }
           ],
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -14001,32 +13888,32 @@
       "dependsOn": [
         "weaving-site@0.216.14|@clerk/clerk-react@5.61.9",
         "weaving-site@0.216.14|@codecov/vite-plugin@2.0.1",
-        "weaving-site@0.216.14|@sentry/react@11.23.0",
+        "weaving-site@0.216.14|@sentry/react@11.28.0",
         "weaving-site@0.216.14|@tailwindcss/vite@4.3.5",
-        "weaving-site@0.216.14|@tanstack/react-query@5.108.5",
+        "weaving-site@0.216.14|@tanstack/react-query@5.108.8",
         "weaving-site@0.216.14|@types/dompurify@3.2.0",
-        "weaving-site@0.216.14|@types/node@26.6.11",
+        "weaving-site@0.216.14|@types/node@26.6.12",
         "weaving-site@0.216.14|@types/react-dom@19.3.0",
-        "weaving-site@0.216.14|@types/react@19.3.3",
-        "weaving-site@0.216.14|@typescript-eslint/eslint-plugin@8.74.0",
-        "weaving-site@0.216.14|@typescript-eslint/parser@8.74.0",
+        "weaving-site@0.216.14|@types/react@19.3.4",
+        "weaving-site@0.216.14|@typescript-eslint/eslint-plugin@8.76.0",
+        "weaving-site@0.216.14|@typescript-eslint/parser@8.76.0",
         "weaving-site@0.216.14|@vitejs/plugin-react@6.3.1",
         "weaving-site@0.216.14|class-variance-authority@0.7.1",
         "weaving-site@0.216.14|clsx@2.1.1",
         "weaving-site@0.216.14|dompurify@3.5.1",
         "weaving-site@0.216.14|eslint-plugin-react-hooks@7.1.1",
-        "weaving-site@0.216.14|eslint@10.16.0",
-        "weaving-site@0.216.14|i18next@27.2.11",
-        "weaving-site@0.216.14|lucide-react@1.88.0",
+        "weaving-site@0.216.14|eslint@10.17.0",
+        "weaving-site@0.216.14|i18next@27.2.15",
+        "weaving-site@0.216.14|lucide-react@1.94.0",
         "weaving-site@0.216.14|react-colorful@5.9.0",
         "weaving-site@0.216.14|react-dom@19.3.1",
         "weaving-site@0.216.14|react-i18next@18.0.3",
-        "weaving-site@0.216.14|react-router-dom@7.18.7",
+        "weaving-site@0.216.14|react-router-dom@7.18.8",
         "weaving-site@0.216.14|react@19.3.1",
         "weaving-site@0.216.14|tailwind-merge@3.7.3",
         "weaving-site@0.216.14|tailwindcss@4.3.5",
         "weaving-site@0.216.14|typescript@6.0.3",
-        "weaving-site@0.216.14|vite@8.4.1"
+        "weaving-site@0.216.14|vite@8.4.4"
       ]
     },
     {
@@ -14043,16 +13930,16 @@
       "dependsOn": [
         "weaving-site@0.216.14|@codecov/bundler-plugin-core@2.0.1",
         "weaving-site@0.216.14|unplugin@1.16.1",
-        "weaving-site@0.216.14|vite@8.4.1"
+        "weaving-site@0.216.14|vite@8.4.4"
       ]
     },
     {
-      "ref": "weaving-site@0.216.14|@sentry/react@11.23.0",
+      "ref": "weaving-site@0.216.14|@sentry/react@11.28.0",
       "dependsOn": [
-        "weaving-site@0.216.14|@sentry/browser@11.23.0",
-        "weaving-site@0.216.14|@sentry/conventions@0.37.0",
-        "weaving-site@0.216.14|@sentry/core@11.23.0",
-        "weaving-site@0.216.14|react-router@7.18.7",
+        "weaving-site@0.216.14|@sentry/browser@11.28.0",
+        "weaving-site@0.216.14|@sentry/conventions@0.38.0",
+        "weaving-site@0.216.14|@sentry/core@11.28.0",
+        "weaving-site@0.216.14|react-router@7.18.8",
         "weaving-site@0.216.14|react@19.3.1"
       ]
     },
@@ -14062,14 +13949,14 @@
         "weaving-site@0.216.14|@tailwindcss/node@4.3.5",
         "weaving-site@0.216.14|@tailwindcss/oxide@4.3.5",
         "weaving-site@0.216.14|tailwindcss@4.3.5",
-        "weaving-site@0.216.14|vite@8.4.1"
+        "weaving-site@0.216.14|vite@8.4.4"
       ]
     },
     {
-      "ref": "weaving-site@0.216.14|@tanstack/react-query@5.108.5",
+      "ref": "weaving-site@0.216.14|@tanstack/react-query@5.108.8",
       "dependsOn": [
-        "weaving-site@0.216.14|@tanstack/query-core@5.108.5",
-        "weaving-site@0.216.14|@types/react@19.3.3",
+        "weaving-site@0.216.14|@tanstack/query-core@5.108.8",
+        "weaving-site@0.216.14|@types/react@19.3.4",
         "weaving-site@0.216.14|react@19.3.1"
       ]
     },
@@ -14080,7 +13967,7 @@
       ]
     },
     {
-      "ref": "weaving-site@0.216.14|@types/node@26.6.11",
+      "ref": "weaving-site@0.216.14|@types/node@26.6.12",
       "dependsOn": [
         "weaving-site@0.216.14|undici-types@8.9.0"
       ]
@@ -14088,28 +13975,28 @@
     {
       "ref": "weaving-site@0.216.14|@types/react-dom@19.3.0",
       "dependsOn": [
-        "weaving-site@0.216.14|@types/react@19.3.3"
+        "weaving-site@0.216.14|@types/react@19.3.4"
       ]
     },
     {
-      "ref": "weaving-site@0.216.14|@types/react@19.3.3",
+      "ref": "weaving-site@0.216.14|@types/react@19.3.4",
       "dependsOn": [
-        "weaving-site@0.216.14|@types/react@19.3.3|csstype@3.2.3"
+        "weaving-site@0.216.14|@types/react@19.3.4|csstype@3.2.3"
       ]
     },
     {
-      "ref": "weaving-site@0.216.14|@types/react@19.3.3|csstype@3.2.3"
+      "ref": "weaving-site@0.216.14|@types/react@19.3.4|csstype@3.2.3"
     },
     {
-      "ref": "weaving-site@0.216.14|@typescript-eslint/eslint-plugin@8.74.0",
+      "ref": "weaving-site@0.216.14|@typescript-eslint/eslint-plugin@8.76.0",
       "dependsOn": [
         "weaving-site@0.216.14|@eslint-community/regexpp@4.12.2",
-        "weaving-site@0.216.14|@typescript-eslint/parser@8.74.0",
-        "weaving-site@0.216.14|@typescript-eslint/scope-manager@8.74.0",
-        "weaving-site@0.216.14|@typescript-eslint/type-utils@8.74.0",
-        "weaving-site@0.216.14|@typescript-eslint/utils@8.74.0",
-        "weaving-site@0.216.14|@typescript-eslint/visitor-keys@8.74.0",
-        "weaving-site@0.216.14|eslint@10.16.0",
+        "weaving-site@0.216.14|@typescript-eslint/parser@8.76.0",
+        "weaving-site@0.216.14|@typescript-eslint/scope-manager@8.76.0",
+        "weaving-site@0.216.14|@typescript-eslint/type-utils@8.76.0",
+        "weaving-site@0.216.14|@typescript-eslint/utils@8.76.0",
+        "weaving-site@0.216.14|@typescript-eslint/visitor-keys@8.76.0",
+        "weaving-site@0.216.14|eslint@10.17.0",
         "weaving-site@0.216.14|ignore@7.0.6",
         "weaving-site@0.216.14|natural-compare@1.4.0",
         "weaving-site@0.216.14|ts-api-utils@2.5.0",
@@ -14117,14 +14004,14 @@
       ]
     },
     {
-      "ref": "weaving-site@0.216.14|@typescript-eslint/parser@8.74.0",
+      "ref": "weaving-site@0.216.14|@typescript-eslint/parser@8.76.0",
       "dependsOn": [
-        "weaving-site@0.216.14|@typescript-eslint/scope-manager@8.74.0",
-        "weaving-site@0.216.14|@typescript-eslint/types@8.74.0",
-        "weaving-site@0.216.14|@typescript-eslint/typescript-estree@8.74.0",
-        "weaving-site@0.216.14|@typescript-eslint/visitor-keys@8.74.0",
+        "weaving-site@0.216.14|@typescript-eslint/scope-manager@8.76.0",
+        "weaving-site@0.216.14|@typescript-eslint/types@8.76.0",
+        "weaving-site@0.216.14|@typescript-eslint/typescript-estree@8.76.0",
+        "weaving-site@0.216.14|@typescript-eslint/visitor-keys@8.76.0",
         "weaving-site@0.216.14|debug@4.4.3",
-        "weaving-site@0.216.14|eslint@10.16.0",
+        "weaving-site@0.216.14|eslint@10.17.0",
         "weaving-site@0.216.14|typescript@6.0.3"
       ]
     },
@@ -14132,7 +14019,7 @@
       "ref": "weaving-site@0.216.14|@vitejs/plugin-react@6.3.1",
       "dependsOn": [
         "weaving-site@0.216.14|@rolldown/pluginutils@1.1.1",
-        "weaving-site@0.216.14|vite@8.4.1"
+        "weaving-site@0.216.14|vite@8.4.4"
       ]
     },
     {
@@ -14155,14 +14042,14 @@
       "dependsOn": [
         "weaving-site@0.216.14|@babel/core@7.29.7",
         "weaving-site@0.216.14|@babel/parser@7.29.7",
-        "weaving-site@0.216.14|eslint@10.16.0",
+        "weaving-site@0.216.14|eslint@10.17.0",
         "weaving-site@0.216.14|hermes-parser@0.25.1",
         "weaving-site@0.216.14|zod-validation-error@4.0.2",
         "weaving-site@0.216.14|zod@3.25.76"
       ]
     },
     {
-      "ref": "weaving-site@0.216.14|eslint@10.16.0",
+      "ref": "weaving-site@0.216.14|eslint@10.17.0",
       "dependsOn": [
         "weaving-site@0.216.14|@eslint-community/eslint-utils@4.10.1",
         "weaving-site@0.216.14|@eslint-community/regexpp@4.12.2",
@@ -14173,13 +14060,13 @@
         "weaving-site@0.216.14|@humanfs/node@0.16.8",
         "weaving-site@0.216.14|@humanwhocodes/module-importer@1.0.1",
         "weaving-site@0.216.14|@humanwhocodes/retry@0.4.3",
-        "weaving-site@0.216.14|@types/estree@1.0.9",
+        "weaving-site@0.216.14|@types/estree@1.0.11",
         "weaving-site@0.216.14|ajv@6.15.0",
         "weaving-site@0.216.14|cross-spawn@7.1.2",
         "weaving-site@0.216.14|debug@4.4.3",
         "weaving-site@0.216.14|escape-string-regexp@4.0.0",
-        "weaving-site@0.216.14|eslint-scope@9.1.2",
-        "weaving-site@0.216.14|eslint@10.16.0|eslint-visitor-keys@5.0.1",
+        "weaving-site@0.216.14|eslint-scope@9.1.3",
+        "weaving-site@0.216.14|eslint@10.17.0|eslint-visitor-keys@5.0.1",
         "weaving-site@0.216.14|espree@11.2.0",
         "weaving-site@0.216.14|esquery@1.7.0",
         "weaving-site@0.216.14|esutils@2.0.3",
@@ -14187,7 +14074,7 @@
         "weaving-site@0.216.14|file-entry-cache@11.1.5",
         "weaving-site@0.216.14|find-up@5.0.0",
         "weaving-site@0.216.14|glob-parent@6.0.2",
-        "weaving-site@0.216.14|eslint@10.16.0|ignore@5.3.2",
+        "weaving-site@0.216.14|eslint@10.17.0|ignore@5.3.2",
         "weaving-site@0.216.14|imurmurhash@0.1.4",
         "weaving-site@0.216.14|is-glob@4.0.3",
         "weaving-site@0.216.14|jiti@2.7.0",
@@ -14198,21 +14085,21 @@
       ]
     },
     {
-      "ref": "weaving-site@0.216.14|eslint@10.16.0|eslint-visitor-keys@5.0.1"
+      "ref": "weaving-site@0.216.14|eslint@10.17.0|eslint-visitor-keys@5.0.1"
     },
     {
-      "ref": "weaving-site@0.216.14|eslint@10.16.0|ignore@5.3.2"
+      "ref": "weaving-site@0.216.14|eslint@10.17.0|ignore@5.3.2"
     },
     {
-      "ref": "weaving-site@0.216.14|i18next@27.2.11",
+      "ref": "weaving-site@0.216.14|i18next@27.2.15",
       "dependsOn": [
         "weaving-site@0.216.14|typescript@6.0.3"
       ]
     },
     {
-      "ref": "weaving-site@0.216.14|lucide-react@1.88.0",
+      "ref": "weaving-site@0.216.14|lucide-react@1.94.0",
       "dependsOn": [
-        "weaving-site@0.216.14|@types/react@19.3.3",
+        "weaving-site@0.216.14|@types/react@19.3.4",
         "weaving-site@0.216.14|react@19.3.1"
       ]
     },
@@ -14233,18 +14120,18 @@
     {
       "ref": "weaving-site@0.216.14|react-i18next@18.0.3",
       "dependsOn": [
-        "weaving-site@0.216.14|@types/react@19.3.3",
+        "weaving-site@0.216.14|@types/react@19.3.4",
         "weaving-site@0.216.14|html-parse-stringify@4.0.1",
-        "weaving-site@0.216.14|i18next@27.2.11",
+        "weaving-site@0.216.14|i18next@27.2.15",
         "weaving-site@0.216.14|react@19.3.1",
         "weaving-site@0.216.14|typescript@6.0.3"
       ]
     },
     {
-      "ref": "weaving-site@0.216.14|react-router-dom@7.18.7",
+      "ref": "weaving-site@0.216.14|react-router-dom@7.18.8",
       "dependsOn": [
         "weaving-site@0.216.14|react-dom@19.3.1",
-        "weaving-site@0.216.14|react-router@7.18.7",
+        "weaving-site@0.216.14|react-router@7.18.8",
         "weaving-site@0.216.14|react@19.3.1"
       ]
     },
@@ -14261,14 +14148,14 @@
       "ref": "weaving-site@0.216.14|typescript@6.0.3"
     },
     {
-      "ref": "weaving-site@0.216.14|vite@8.4.1",
+      "ref": "weaving-site@0.216.14|vite@8.4.4",
       "dependsOn": [
-        "weaving-site@0.216.14|@types/node@26.6.11",
+        "weaving-site@0.216.14|@types/node@26.6.12",
         "weaving-site@0.216.14|jiti@2.7.0",
         "weaving-site@0.216.14|lightningcss@1.33.0",
         "weaving-site@0.216.14|picomatch@4.0.7",
-        "weaving-site@0.216.14|postcss@8.5.34",
-        "weaving-site@0.216.14|rolldown@1.3.4",
+        "weaving-site@0.216.14|postcss@8.5.35",
+        "weaving-site@0.216.14|rolldown@1.5.1",
         "weaving-site@0.216.14|tinyglobby@0.2.17"
       ]
     },
@@ -14307,29 +14194,29 @@
       ]
     },
     {
-      "ref": "weaving-site@0.216.14|@sentry/browser@11.23.0",
+      "ref": "weaving-site@0.216.14|@sentry/browser@11.28.0",
       "dependsOn": [
-        "weaving-site@0.216.14|@sentry/browser-utils@11.23.0",
-        "weaving-site@0.216.14|@sentry/conventions@0.37.0",
-        "weaving-site@0.216.14|@sentry/core@11.23.0",
-        "weaving-site@0.216.14|@sentry/feedback@11.23.0",
-        "weaving-site@0.216.14|@sentry/replay-canvas@11.23.0",
-        "weaving-site@0.216.14|@sentry/replay@11.23.0"
+        "weaving-site@0.216.14|@sentry/browser-utils@11.28.0",
+        "weaving-site@0.216.14|@sentry/conventions@0.38.0",
+        "weaving-site@0.216.14|@sentry/core@11.28.0",
+        "weaving-site@0.216.14|@sentry/feedback@11.28.0",
+        "weaving-site@0.216.14|@sentry/replay-canvas@11.28.0",
+        "weaving-site@0.216.14|@sentry/replay@11.28.0"
       ]
     },
     {
-      "ref": "weaving-site@0.216.14|@sentry/conventions@0.37.0"
+      "ref": "weaving-site@0.216.14|@sentry/conventions@0.38.0"
     },
     {
-      "ref": "weaving-site@0.216.14|@sentry/core@11.23.0",
+      "ref": "weaving-site@0.216.14|@sentry/core@11.28.0",
       "dependsOn": [
-        "weaving-site@0.216.14|@sentry/conventions@0.37.0"
+        "weaving-site@0.216.14|@sentry/conventions@0.38.0"
       ]
     },
     {
-      "ref": "weaving-site@0.216.14|react-router@7.18.7",
+      "ref": "weaving-site@0.216.14|react-router@7.18.8",
       "dependsOn": [
-        "weaving-site@0.216.14|@types/react@19.3.3",
+        "weaving-site@0.216.14|@types/react@19.3.4",
         "weaving-site@0.216.14|cookie@1.1.1",
         "weaving-site@0.216.14|react-dom@19.3.1",
         "weaving-site@0.216.14|react@19.3.1",
@@ -14344,7 +14231,7 @@
         "weaving-site@0.216.14|jiti@2.7.0",
         "weaving-site@0.216.14|lightningcss@1.33.0",
         "weaving-site@0.216.14|magic-string@1.4.5",
-        "weaving-site@0.216.14|source-map-js@1.2.4",
+        "weaving-site@0.216.14|source-map-js@1.3.0",
         "weaving-site@0.216.14|tailwindcss@4.3.5"
       ]
     },
@@ -14356,7 +14243,7 @@
       ]
     },
     {
-      "ref": "weaving-site@0.216.14|@tanstack/query-core@5.108.5"
+      "ref": "weaving-site@0.216.14|@tanstack/query-core@5.108.8"
     },
     {
       "ref": "weaving-site@0.216.14|undici-types@8.9.0"
@@ -14365,44 +14252,44 @@
       "ref": "weaving-site@0.216.14|@eslint-community/regexpp@4.12.2"
     },
     {
-      "ref": "weaving-site@0.216.14|@typescript-eslint/scope-manager@8.74.0",
+      "ref": "weaving-site@0.216.14|@typescript-eslint/scope-manager@8.76.0",
       "dependsOn": [
-        "weaving-site@0.216.14|@typescript-eslint/types@8.74.0",
-        "weaving-site@0.216.14|@typescript-eslint/visitor-keys@8.74.0"
+        "weaving-site@0.216.14|@typescript-eslint/types@8.76.0",
+        "weaving-site@0.216.14|@typescript-eslint/visitor-keys@8.76.0"
       ]
     },
     {
-      "ref": "weaving-site@0.216.14|@typescript-eslint/type-utils@8.74.0",
+      "ref": "weaving-site@0.216.14|@typescript-eslint/type-utils@8.76.0",
       "dependsOn": [
-        "weaving-site@0.216.14|@typescript-eslint/types@8.74.0",
-        "weaving-site@0.216.14|@typescript-eslint/typescript-estree@8.74.0",
-        "weaving-site@0.216.14|@typescript-eslint/utils@8.74.0",
+        "weaving-site@0.216.14|@typescript-eslint/types@8.76.0",
+        "weaving-site@0.216.14|@typescript-eslint/typescript-estree@8.76.0",
+        "weaving-site@0.216.14|@typescript-eslint/utils@8.76.0",
         "weaving-site@0.216.14|debug@4.4.3",
-        "weaving-site@0.216.14|eslint@10.16.0",
+        "weaving-site@0.216.14|eslint@10.17.0",
         "weaving-site@0.216.14|ts-api-utils@2.5.0",
         "weaving-site@0.216.14|typescript@6.0.3"
       ]
     },
     {
-      "ref": "weaving-site@0.216.14|@typescript-eslint/utils@8.74.0",
+      "ref": "weaving-site@0.216.14|@typescript-eslint/utils@8.76.0",
       "dependsOn": [
         "weaving-site@0.216.14|@eslint-community/eslint-utils@4.10.1",
-        "weaving-site@0.216.14|@typescript-eslint/scope-manager@8.74.0",
-        "weaving-site@0.216.14|@typescript-eslint/types@8.74.0",
-        "weaving-site@0.216.14|@typescript-eslint/typescript-estree@8.74.0",
-        "weaving-site@0.216.14|eslint@10.16.0",
+        "weaving-site@0.216.14|@typescript-eslint/scope-manager@8.76.0",
+        "weaving-site@0.216.14|@typescript-eslint/types@8.76.0",
+        "weaving-site@0.216.14|@typescript-eslint/typescript-estree@8.76.0",
+        "weaving-site@0.216.14|eslint@10.17.0",
         "weaving-site@0.216.14|typescript@6.0.3"
       ]
     },
     {
-      "ref": "weaving-site@0.216.14|@typescript-eslint/visitor-keys@8.74.0",
+      "ref": "weaving-site@0.216.14|@typescript-eslint/visitor-keys@8.76.0",
       "dependsOn": [
-        "weaving-site@0.216.14|@typescript-eslint/types@8.74.0",
-        "weaving-site@0.216.14|@typescript-eslint/visitor-keys@8.74.0|eslint-visitor-keys@5.0.1"
+        "weaving-site@0.216.14|@typescript-eslint/types@8.76.0",
+        "weaving-site@0.216.14|@typescript-eslint/visitor-keys@8.76.0|eslint-visitor-keys@5.0.1"
       ]
     },
     {
-      "ref": "weaving-site@0.216.14|@typescript-eslint/visitor-keys@8.74.0|eslint-visitor-keys@5.0.1"
+      "ref": "weaving-site@0.216.14|@typescript-eslint/visitor-keys@8.76.0|eslint-visitor-keys@5.0.1"
     },
     {
       "ref": "weaving-site@0.216.14|ignore@7.0.6"
@@ -14417,15 +14304,15 @@
       ]
     },
     {
-      "ref": "weaving-site@0.216.14|@typescript-eslint/types@8.74.0"
+      "ref": "weaving-site@0.216.14|@typescript-eslint/types@8.76.0"
     },
     {
-      "ref": "weaving-site@0.216.14|@typescript-eslint/typescript-estree@8.74.0",
+      "ref": "weaving-site@0.216.14|@typescript-eslint/typescript-estree@8.76.0",
       "dependsOn": [
-        "weaving-site@0.216.14|@typescript-eslint/project-service@8.74.0",
-        "weaving-site@0.216.14|@typescript-eslint/tsconfig-utils@8.74.0",
-        "weaving-site@0.216.14|@typescript-eslint/types@8.74.0",
-        "weaving-site@0.216.14|@typescript-eslint/visitor-keys@8.74.0",
+        "weaving-site@0.216.14|@typescript-eslint/project-service@8.76.0",
+        "weaving-site@0.216.14|@typescript-eslint/tsconfig-utils@8.76.0",
+        "weaving-site@0.216.14|@typescript-eslint/types@8.76.0",
+        "weaving-site@0.216.14|@typescript-eslint/visitor-keys@8.76.0",
         "weaving-site@0.216.14|debug@4.4.3",
         "weaving-site@0.216.14|minimatch@11.0.10",
         "weaving-site@0.216.14|semver@7.8.5",
@@ -14494,7 +14381,7 @@
       "ref": "weaving-site@0.216.14|@eslint-community/eslint-utils@4.10.1",
       "dependsOn": [
         "weaving-site@0.216.14|eslint-visitor-keys@3.4.3",
-        "weaving-site@0.216.14|eslint@10.16.0"
+        "weaving-site@0.216.14|eslint@10.17.0"
       ]
     },
     {
@@ -14539,7 +14426,7 @@
       "ref": "weaving-site@0.216.14|@humanwhocodes/retry@0.4.3"
     },
     {
-      "ref": "weaving-site@0.216.14|@types/estree@1.0.9"
+      "ref": "weaving-site@0.216.14|@types/estree@1.0.11"
     },
     {
       "ref": "weaving-site@0.216.14|ajv@6.15.0",
@@ -14562,11 +14449,9 @@
       "ref": "weaving-site@0.216.14|escape-string-regexp@4.0.0"
     },
     {
-      "ref": "weaving-site@0.216.14|eslint-scope@9.1.2",
+      "ref": "weaving-site@0.216.14|eslint-scope@9.1.3",
       "dependsOn": [
-        "weaving-site@0.216.14|@types/esrecurse@4.3.1",
-        "weaving-site@0.216.14|@types/estree@1.0.9",
-        "weaving-site@0.216.14|esrecurse@4.3.0",
+        "weaving-site@0.216.14|@types/estree@1.0.11",
         "weaving-site@0.216.14|estraverse@5.3.0"
       ]
     },
@@ -14662,18 +14547,18 @@
       "ref": "weaving-site@0.216.14|picomatch@4.0.7"
     },
     {
-      "ref": "weaving-site@0.216.14|postcss@8.5.34",
+      "ref": "weaving-site@0.216.14|postcss@8.5.35",
       "dependsOn": [
         "weaving-site@0.216.14|nanoid@3.3.20",
         "weaving-site@0.216.14|picocolors@1.1.1",
-        "weaving-site@0.216.14|source-map-js@1.2.4"
+        "weaving-site@0.216.14|source-map-js@1.3.0"
       ]
     },
     {
-      "ref": "weaving-site@0.216.14|rolldown@1.3.4",
+      "ref": "weaving-site@0.216.14|rolldown@1.5.1",
       "dependsOn": [
-        "weaving-site@0.216.14|@oxc-project/types@0.160.0",
-        "weaving-site@0.216.14|@rolldown/binding-linux-x64-gnu@1.3.4",
+        "weaving-site@0.216.14|@oxc-project/types@0.163.0",
+        "weaving-site@0.216.14|@rolldown/binding-linux-x64-gnu@1.5.1",
         "weaving-site@0.216.14|@rolldown/pluginutils@1.1.1"
       ]
     },
@@ -14750,31 +14635,32 @@
       "ref": "weaving-site@0.216.14|webpack-virtual-modules@0.6.2"
     },
     {
-      "ref": "weaving-site@0.216.14|@sentry/browser-utils@11.23.0",
+      "ref": "weaving-site@0.216.14|@sentry/browser-utils@11.28.0",
       "dependsOn": [
-        "weaving-site@0.216.14|@sentry/conventions@0.37.0",
-        "weaving-site@0.216.14|@sentry/core@11.23.0",
+        "weaving-site@0.216.14|@sentry/conventions@0.38.0",
+        "weaving-site@0.216.14|@sentry/core@11.28.0",
         "weaving-site@0.216.14|web-vitals@6.2.3"
       ]
     },
     {
-      "ref": "weaving-site@0.216.14|@sentry/feedback@11.23.0",
+      "ref": "weaving-site@0.216.14|@sentry/feedback@11.28.0",
       "dependsOn": [
-        "weaving-site@0.216.14|@sentry/core@11.23.0"
+        "weaving-site@0.216.14|@sentry/core@11.28.0"
       ]
     },
     {
-      "ref": "weaving-site@0.216.14|@sentry/replay-canvas@11.23.0",
+      "ref": "weaving-site@0.216.14|@sentry/replay-canvas@11.28.0",
       "dependsOn": [
-        "weaving-site@0.216.14|@sentry/core@11.23.0",
-        "weaving-site@0.216.14|@sentry/replay@11.23.0"
+        "weaving-site@0.216.14|@sentry/browser-utils@11.28.0",
+        "weaving-site@0.216.14|@sentry/core@11.28.0",
+        "weaving-site@0.216.14|@sentry/replay@11.28.0"
       ]
     },
     {
-      "ref": "weaving-site@0.216.14|@sentry/replay@11.23.0",
+      "ref": "weaving-site@0.216.14|@sentry/replay@11.28.0",
       "dependsOn": [
-        "weaving-site@0.216.14|@sentry/browser-utils@11.23.0",
-        "weaving-site@0.216.14|@sentry/core@11.23.0"
+        "weaving-site@0.216.14|@sentry/browser-utils@11.28.0",
+        "weaving-site@0.216.14|@sentry/core@11.28.0"
       ]
     },
     {
@@ -14804,7 +14690,7 @@
       ]
     },
     {
-      "ref": "weaving-site@0.216.14|source-map-js@1.2.4"
+      "ref": "weaving-site@0.216.14|source-map-js@1.3.0"
     },
     {
       "ref": "weaving-site@0.216.14|@tailwindcss/oxide-linux-x64-gnu@4.3.5"
@@ -14857,16 +14743,16 @@
       "ref": "weaving-site@0.216.14|@tailwindcss/oxide-wasm32-wasi@4.3.5|tslib@2.8.1"
     },
     {
-      "ref": "weaving-site@0.216.14|@typescript-eslint/project-service@8.74.0",
+      "ref": "weaving-site@0.216.14|@typescript-eslint/project-service@8.76.0",
       "dependsOn": [
-        "weaving-site@0.216.14|@typescript-eslint/tsconfig-utils@8.74.0",
-        "weaving-site@0.216.14|@typescript-eslint/types@8.74.0",
+        "weaving-site@0.216.14|@typescript-eslint/tsconfig-utils@8.76.0",
+        "weaving-site@0.216.14|@typescript-eslint/types@8.76.0",
         "weaving-site@0.216.14|debug@4.4.3",
         "weaving-site@0.216.14|typescript@6.0.3"
       ]
     },
     {
-      "ref": "weaving-site@0.216.14|@typescript-eslint/tsconfig-utils@8.74.0",
+      "ref": "weaving-site@0.216.14|@typescript-eslint/tsconfig-utils@8.76.0",
       "dependsOn": [
         "weaving-site@0.216.14|typescript@6.0.3"
       ]
@@ -15013,15 +14899,6 @@
       ]
     },
     {
-      "ref": "weaving-site@0.216.14|@types/esrecurse@4.3.1"
-    },
-    {
-      "ref": "weaving-site@0.216.14|esrecurse@4.3.0",
-      "dependsOn": [
-        "weaving-site@0.216.14|estraverse@5.3.0"
-      ]
-    },
-    {
       "ref": "weaving-site@0.216.14|estraverse@5.3.0"
     },
     {
@@ -15090,10 +14967,10 @@
       "ref": "weaving-site@0.216.14|picocolors@1.1.1"
     },
     {
-      "ref": "weaving-site@0.216.14|@oxc-project/types@0.160.0"
+      "ref": "weaving-site@0.216.14|@oxc-project/types@0.163.0"
     },
     {
-      "ref": "weaving-site@0.216.14|@rolldown/binding-linux-x64-gnu@1.3.4"
+      "ref": "weaving-site@0.216.14|@rolldown/binding-linux-x64-gnu@1.5.1"
     },
     {
       "ref": "weaving-site@0.216.14|fdir@6.5.0",
