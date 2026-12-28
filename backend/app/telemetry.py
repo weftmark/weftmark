@@ -23,16 +23,17 @@ def configure_telemetry(settings) -> None:
 
     try:
         from opentelemetry import metrics, trace
-        from opentelemetry._logs import set_logger_provider
-        from opentelemetry.exporter.otlp.proto.http._log_exporter import OTLPLogExporter
+        from opentelemetry.exporter.otlp.proto.http.log_exporter import OTLPLogExporter
         from opentelemetry.exporter.otlp.proto.http.metric_exporter import OTLPMetricExporter
         from opentelemetry.exporter.otlp.proto.http.trace_exporter import OTLPSpanExporter
         from opentelemetry.instrumentation.botocore import BotocoreInstrumentor
         from opentelemetry.instrumentation.httpx import HTTPXClientInstrumentor
         from opentelemetry.instrumentation.logging import LoggingInstrumentor
+        from opentelemetry.instrumentation.logging.handler import LoggingHandler
         from opentelemetry.instrumentation.sqlalchemy import SQLAlchemyInstrumentor
-        from opentelemetry.sdk._logs import LoggerProvider
-        from opentelemetry.sdk._logs.export import BatchLogRecordProcessor
+        from opentelemetry.logs import set_logger_provider
+        from opentelemetry.sdk.logs import LoggerProvider
+        from opentelemetry.sdk.logs.export import BatchLogRecordProcessor
         from opentelemetry.sdk.metrics import MeterProvider
         from opentelemetry.sdk.metrics.export import PeriodicExportingMetricReader
         from opentelemetry.sdk.resources import SERVICE_NAME, SERVICE_VERSION, Resource
@@ -62,9 +63,9 @@ def configure_telemetry(settings) -> None:
         )
         metrics.set_meter_provider(meter_provider)
 
-        # Logs — bridge Python logging → OTel log pipeline → Loki
-        from opentelemetry.sdk._logs import LoggingHandler
-
+        # Logs — bridge Python logging → OTel log pipeline → Loki.
+        # LoggingHandler lives in opentelemetry-instrumentation-logging since
+        # SDK 1.46 removed it from opentelemetry.sdk._logs.
         logger_provider = LoggerProvider(resource=resource)
         logger_provider.add_log_record_processor(BatchLogRecordProcessor(OTLPLogExporter()))
         set_logger_provider(logger_provider)
@@ -78,8 +79,10 @@ def configure_telemetry(settings) -> None:
         HTTPXClientInstrumentor().instrument()
         BotocoreInstrumentor().instrument()
         CeleryInstrumentor().instrument()
-        # Inject OTel trace context into Python log records (trace_id, span_id fields)
-        LoggingInstrumentor().instrument(set_logging_format=False)
+        # Inject OTel trace context into Python log records (trace_id, span_id fields).
+        # enable_log_auto_instrumentation=False: the instrumentor would otherwise
+        # attach a second LoggingHandler and every record would be exported twice.
+        LoggingInstrumentor().instrument(set_logging_format=False, enable_log_auto_instrumentation=False)
 
         # Pool gauges and business entity gauges — import after provider is set
         from app.database import engine as _db_engine
