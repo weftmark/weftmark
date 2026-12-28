@@ -32,7 +32,7 @@
   {
     "License": "BSD-2-Clause",
     "Name": "Pygments",
-    "Version": "2.21.0"
+    "Version": "2.21.1"
   },
   {
     "License": "MIT",
@@ -77,7 +77,7 @@
   {
     "License": "MIT",
     "Name": "annotated-types",
-    "Version": "0.8.0"
+    "Version": "0.9.0"
   },
   {
     "License": "MIT",
@@ -117,12 +117,12 @@
   {
     "License": "Apache-2.0",
     "Name": "boto3",
-    "Version": "1.44.19"
+    "Version": "1.45.3"
   },
   {
     "License": "Apache-2.0",
     "Name": "botocore",
-    "Version": "1.44.23"
+    "Version": "1.45.8"
   },
   {
     "License": "BSD-3-Clause",
@@ -142,7 +142,7 @@
   {
     "License": "0BSD",
     "Name": "chardet",
-    "Version": "7.7.0"
+    "Version": "7.8.0"
   },
   {
     "License": "MIT",
@@ -177,7 +177,7 @@
   {
     "License": "Apache-2.0 OR BSD-3-Clause",
     "Name": "cryptography",
-    "Version": "50.0.2"
+    "Version": "51.0.1"
   },
   {
     "License": "Apache Software License; Apache-2.0",
@@ -207,7 +207,7 @@
   {
     "License": "MIT",
     "Name": "fastapi",
-    "Version": "0.165.2"
+    "Version": "0.168.3"
   },
   {
     "License": "MIT",
@@ -282,7 +282,7 @@
   {
     "License": "BSD-3-Clause",
     "Name": "jsonpointer",
-    "Version": "3.12"
+    "Version": "3.13"
   },
   {
     "License": "MIT",
@@ -342,72 +342,72 @@
   {
     "License": "Apache-2.0",
     "Name": "opentelemetry-api",
-    "Version": "1.45.2"
+    "Version": "1.46.2"
   },
   {
     "License": "Apache-2.0",
     "Name": "opentelemetry-exporter-http-transport",
-    "Version": "0.66b2"
+    "Version": "0.67b2"
   },
   {
     "License": "Apache-2.0",
     "Name": "opentelemetry-exporter-otlp-common",
-    "Version": "0.66b2"
+    "Version": "0.67b2"
   },
   {
     "License": "Apache-2.0",
     "Name": "opentelemetry-exporter-otlp-proto-common",
-    "Version": "1.45.2"
+    "Version": "1.46.2"
   },
   {
     "License": "Apache-2.0",
     "Name": "opentelemetry-exporter-otlp-proto-http",
-    "Version": "1.45.2"
+    "Version": "1.46.2"
   },
   {
     "License": "Apache-2.0",
     "Name": "opentelemetry-instrumentation",
-    "Version": "0.66b2"
+    "Version": "0.67b2"
   },
   {
     "License": "Apache-2.0",
     "Name": "opentelemetry-instrumentation-asgi",
-    "Version": "0.66b2"
+    "Version": "0.67b2"
   },
   {
     "License": "Apache-2.0",
     "Name": "opentelemetry-instrumentation-botocore",
-    "Version": "0.66b2"
+    "Version": "0.67b2"
   },
   {
     "License": "Apache-2.0",
     "Name": "opentelemetry-instrumentation-celery",
-    "Version": "0.66b2"
+    "Version": "0.67b2"
   },
   {
     "License": "Apache-2.0",
     "Name": "opentelemetry-instrumentation-fastapi",
-    "Version": "0.66b2"
+    "Version": "0.67b2"
   },
   {
     "License": "Apache-2.0",
     "Name": "opentelemetry-instrumentation-httpx",
-    "Version": "0.66b2"
+    "Version": "0.67b2"
   },
   {
     "License": "Apache-2.0",
     "Name": "opentelemetry-instrumentation-logging",
-    "Version": "0.66b2"
+    "Version": "0.67b2"
   },
   {
     "License": "Apache-2.0",
     "Name": "opentelemetry-instrumentation-redis",
-    "Version": "0.66b2"
+    "Version": "0.67b2"
   },
   {
     "License": "Apache-2.0",
     "Name": "opentelemetry-instrumentation-sqlalchemy",
-    "Version": "0.66b2"
+    "Version": "0.67b2"
   },
   {
     "License": "Apache-2.0",
@@ -417,22 +417,22 @@
   {
     "License": "Apache-2.0",
     "Name": "opentelemetry-proto",
-    "Version": "1.45.2"
+    "Version": "1.46.2"
   },
   {
     "License": "Apache-2.0",
     "Name": "opentelemetry-sdk",
-    "Version": "1.45.2"
+    "Version": "1.46.2"
   },
   {
     "License": "Apache-2.0",
     "Name": "opentelemetry-semantic-conventions",
-    "Version": "0.66b2"
+    "Version": "0.67b2"
   },
   {
     "License": "Apache-2.0",
     "Name": "opentelemetry-util-http",
-    "Version": "0.66b2"
+    "Version": "0.67b2"
   },
   {
     "License": "MIT; MIT License",
@@ -532,12 +532,12 @@
   {
     "License": "BSD-3-Clause",
     "Name": "python-dotenv",
-    "Version": "1.2.4"
+    "Version": "1.2.5"
   },
   {
     "License": "Apache-2.0",
     "Name": "python-multipart",
-    "Version": "0.0.34"
+    "Version": "0.0.36"
   },
   {
     "License": "MIT",
@@ -547,7 +547,7 @@
   {
     "License": "MIT",
     "Name": "redis",
-    "Version": "8.2.0"
+    "Version": "8.2.1"
   },
   {
     "License": "MIT",
@@ -582,17 +582,17 @@
   {
     "License": "MIT",
     "Name": "rpds-py",
-    "Version": "2026.9.1"
+    "Version": "2026.12.2"
   },
   {
     "License": "Apache License 2.0; Apache Software License",
     "Name": "s3transfer",
-    "Version": "0.19.4"
+    "Version": "0.19.5"
   },
   {
     "License": "MIT",
     "Name": "sentry-sdk",
-    "Version": "3.0.2"
+    "Version": "3.1.0"
   },
   {
     "License": "MIT",
@@ -667,7 +667,7 @@
   {
     "License": "BSD-3-Clause",
     "Name": "uvicorn",
-    "Version": "0.55.0"
+    "Version": "0.58.0"
   },
   {
     "License": "Apache Software License; MIT License",
@@ -687,7 +687,7 @@
   {
     "License": "BSD License; BSD-3-Clause",
     "Name": "webcolors",
-    "Version": "25.10.0"
+    "Version": "26.12.1"
   },
   {
     "License": "BSD-3-Clause",
