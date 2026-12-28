@@ -21,7 +21,7 @@ svix==2.11.2
 boto3==1.45.3
 psutil==7.2.2
 pip-audit
-croniter==7.0.0
+croniter==8.0.1
 setuptools<85
 opentelemetry-api==1.46.2
 opentelemetry-sdk==1.46.2
